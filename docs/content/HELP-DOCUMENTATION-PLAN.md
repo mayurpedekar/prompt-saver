@@ -1,0 +1,2 @@
+# Help Documentation Plan
+Pages: getting-started (Tier 1); keyboard-shortcuts, prompt-variables, import-export, backup-restore, local-storage (Tier 2); offline-mode (Tier 3). Each: task steps, screenshots when browser available, honest limits (in-tab shortcuts only, IndexedDB not encrypted, Trash 30-day on-open cleanup, PWA install varies by browser). Help solves product problems; blog captures search demand — cross-link, don't duplicate.

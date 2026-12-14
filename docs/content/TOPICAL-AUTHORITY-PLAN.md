@@ -1,0 +1,3 @@
+# Topical Authority Plan
+Pillars: (1) Prompt management fundamentals (homepage + organization guides), (2) Platform workflows (ChatGPT/Claude/Gemini save guides), (3) Template library (categories + 40 original templates), (4) Privacy/backup/offline (help + guides), (5) Keyboard productivity (shortcuts/variables/quick access).
+Sequence: Tier 1 pages → coding/SEO templates (strongest product fit) → comparison + platform guides → marketing/writing templates → long-tail guides. Every piece links to a pillar and to /app/ where natural. No mass-generated pages; each template/guide original with examples.

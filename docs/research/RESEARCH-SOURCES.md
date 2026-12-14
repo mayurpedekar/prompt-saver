@@ -69,3 +69,8 @@ Method: seed list from Phase 1 brief, expanded via browser.search SERP review (t
 - Astro Docs — @astrojs/preact integration (Preact ~3kB): https://v4.docs.astro.build/en/guides/integrations-guide/preact/ (checked 2026-12-14)
 - RDAP domain checks via https://rdap.org/ for Prompt Saver candidates (2026-12-14; results in DOMAIN-RESEARCH.md; pricing not verified)
 - Project skills consulted briefly: site-architecture, analytics, cloudflare, web-design-guidelines (.agents/skills/)
+
+## Phase 5 (2026-12-14)
+- Semrush US free Keyword Magic Tool + Keyword Overview (signed-in access rejected: saved login invalid; free limits exhausted) — verified metrics in docs/seo/MASTER-KEYWORDS.csv marked verified-semrush-us.
+- Live SERP review via browser.search: ai prompt manager; prompt saver; how to save chatgpt prompts; ai prompt library.
+- Phase 1 research files reused. All other keywords qualitative-only, no invented metrics.

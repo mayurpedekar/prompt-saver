@@ -1,0 +1,26 @@
+page_url,page_type,launch_tier,indexability,sitemap,status
+/,homepage,Tier 1,index,yes,exists
+/features/,feature,Tier 1,index,yes,exists
+/templates/,collection,Tier 1,index,yes,planned
+/templates/coding/,collection,Tier 2,index,yes,planned
+/templates/seo/,collection,Tier 2,index,yes,planned
+/templates/marketing/,collection,Tier 2,index,yes,planned
+/templates/writing/,collection,Tier 2,index,yes,planned
+/templates/business/,collection,Tier 3,index,yes,planned
+/templates/education/,collection,Tier 3,index,yes,planned
+/blog/,collection,Tier 1,index,yes,planned
+/blog/how-to-save-chatgpt-prompts/,article,Tier 1,index,yes,planned
+/blog/how-to-organize-ai-prompts/,article,Tier 1,index,yes,planned
+/blog/best-prompt-managers/,article,Tier 2,index,yes,planned
+/help/getting-started/,help,Tier 1,index,yes,planned
+/help/keyboard-shortcuts/,help,Tier 2,index,yes,planned
+/help/prompt-variables/,help,Tier 2,index,yes,planned
+/help/import-export/,help,Tier 2,index,yes,planned
+/help/backup-restore/,help,Tier 2,index,yes,planned
+/help/local-storage/,help,Tier 2,index,yes,planned
+/help/offline-mode/,help,Tier 3,index,yes,planned
+/about/,page,Tier 1,index,yes,planned
+/contact/,page,Tier 3,index,yes,planned
+/privacy-policy/,legal,Tier 1,index,yes,exists
+/terms/,legal,Tier 1,index,yes,exists
+/app/,app,Tier 1,noindex,no,exists
