@@ -1,0 +1,12 @@
+# Decision Log
+- 2026-12-14 Phase 0 project root was `~/workspace/tool-website/`; renamed 2026-12-14 to `~/workspace/prompt-saver/` for Phase 1 after verifying it contained only Phase 0 config/skills/docs, no unrelated code, credentials or analytics IDs. Existing root `~/AGENTS.md` left untouched; project AGENTS.md lives in the project root.
+- 2026-12-14 Astro MCP: Muse has no native registry/settings for a no-auth custom MCP server (custom-connector flow covers API-key/OAuth services). Verified working alternative: `.mcp.json` for compatible clients + `scripts/astro_docs_mcp.py` helper, tested with a real `search_astro_docs` query. Not claimed as natively connected.
+- 2026-12-14 Skills installed project-locally (copy mode) via `npx skills` v1.11.0 into `.agents/skills/`, tracked by `skills-lock.json`. Muse reads them explicitly per AGENTS.md activation rules; no global installs. `.claude/skills/` copies were created by the installer for Claude Code compatibility.
+- 2026-12-14 Duplicates avoided: Lexington `astro-content-collections` and `astro-tailwind-best-practices` skipped; marketing `competitors` (comparison pages) replaced with `competitor-profiling` (competitor analysis).
+- 2026-12-14 Tailwind docs snapshot NOT initialised (licence not accepted); official online docs are the source; snapshot paths gitignored.
+- 2026-12-14 Phase 0: no repo created (name TBD). Phase 1: user authorised a new private `prompt-saver` repository; outcome recorded in PROJECT-TRACKER.md. No Cloudflare deployment/DNS in Phase 1.
+- 2026-12-14 Hosting remains Cloudflare Pages; Vercel guidelines used for interface quality only, no Vercel/Next.js dependencies.
+- 2026-12-14 Phase 1 identity: Prompt Saver, US English, free local-first prompt manager, AdSense on public content only, workspace ad-free. Fully independent of all existing projects.
+- 2026-12-14 GitHub: create_repository via Muse integration failed 403; repo creation + app selection is a user action. Local commits ready to push; never attach to an existing repo.
+- 2026-12-14 Research recommendations (pending user approval in Phase 2): IndexedDB primary storage; Astro + vanilla TypeScript MVP (Preact escape hatch, no React); homepage public/indexable + `/app/` private noindex workspace; positioning "Save your AI prompts. Copy them anywhere."
+- 2026-12-14 Naming risk: promptsaver.com already operates as a same-name product (10+ products share the name per its own site); domain/trademark decision required.

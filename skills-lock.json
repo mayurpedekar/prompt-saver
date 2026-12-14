@@ -1,0 +1,165 @@
+{
+  "skills": {
+    "add-integration": {
+      "commit": "4b4355ecea8ef4f68c9025f3de5a73c27df59310",
+      "computedHash": "209cdcbef339fec119c09e64a4ecd8fdaaad74a523924e33b7b103953e6a1aa2",
+      "installMode": "copy",
+      "skillPath": "skills/add-integration/SKILL.md",
+      "source": "incluud/astro-agent-skills",
+      "sourceType": "github"
+    },
+    "ai-seo": {
+      "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+      "computedHash": "b7cd56c59ce45f60744c43bba24650188f1a885e4098a029f9c9be4cc6f8beb7",
+      "installMode": "copy",
+      "skillPath": "skills/ai-seo/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "analytics": {
+      "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+      "computedHash": "03520f3205d1bc19696a59ffe7f48e50e388cdfbde2edc93d2523e9b900e1f87",
+      "installMode": "copy",
+      "skillPath": "skills/analytics/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "astro-best-practices": {
+      "commit": "4b4355ecea8ef4f68c9025f3de5a73c27df59310",
+      "computedHash": "c1985bff9075848cd7670e72f49e72f06a53a24881580c6e2bf9b010b30527a7",
+      "installMode": "copy",
+      "skillPath": "skills/astro-best-practices/SKILL.md",
+      "source": "incluud/astro-agent-skills",
+      "sourceType": "github"
+    },
+    "astro-seo": {
+      "commit": "e7d926d0d40af658800bba25e17c9ae4f50e5b5e",
+      "computedHash": "1581aac03e48bc7a800ccf932170f0cc9f09b6e90e10fd7c5f5d28498c3168e1",
+      "installMode": "copy",
+      "skillPath": "skills/astro-seo/SKILL.md",
+      "source": "Lexington-Themes/astro-skills",
+      "sourceType": "github"
+    },
+    "cloudflare": {
+      "commit": "26a7b484ceb2a820a38febe110d190e8cefc7913",
+      "computedHash": "3a494cf24c3847aa5c28b4d074221f96cfaa8a15fac74d111d0c9bea13463e8b",
+      "installMode": "copy",
+      "skillPath": "skills/cloudflare/SKILL.md",
+      "source": "cloudflare/skills",
+      "sourceType": "github"
+    },
+    "competitor-profiling": {
+      "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+      "computedHash": "76efcbc21f1aedb9003897638bba2adf265c05415e57444078c57a7a1021f3c2",
+      "installMode": "copy",
+      "skillPath": "skills/competitor-profiling/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "content-collection": {
+      "commit": "4b4355ecea8ef4f68c9025f3de5a73c27df59310",
+      "computedHash": "487695b59504ec046f3ff3b48992ae079b8b5fa3a8d4c8afb831a3a395eefd3b",
+      "installMode": "copy",
+      "skillPath": "skills/content-collection/SKILL.md",
+      "source": "incluud/astro-agent-skills",
+      "sourceType": "github"
+    },
+    "content-strategy": {
+      "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+      "computedHash": "36d68269151f5cf18c122516124e9427a1034132a2eb4ba977cb96a6c5ab927c",
+      "installMode": "copy",
+      "skillPath": "skills/content-strategy/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "create-component": {
+      "commit": "4b4355ecea8ef4f68c9025f3de5a73c27df59310",
+      "computedHash": "dfaeec3b9170c8d5f9c933113a1b458e7f4d3dcfb97be9f63e4730f70fb3fdda",
+      "installMode": "copy",
+      "skillPath": "skills/create-component/SKILL.md",
+      "source": "incluud/astro-agent-skills",
+      "sourceType": "github"
+    },
+    "docs-lookup": {
+      "commit": "4b4355ecea8ef4f68c9025f3de5a73c27df59310",
+      "computedHash": "e9ee5c43cf33cbe6e507890c868e9455ca72516fb1778579c18e4ce1e0d9e564",
+      "installMode": "copy",
+      "skillPath": "skills/docs-lookup/SKILL.md",
+      "source": "incluud/astro-agent-skills",
+      "sourceType": "github"
+    },
+    "frameworks-on-cloudflare": {
+      "commit": "26a7b484ceb2a820a38febe110d190e8cefc7913",
+      "computedHash": "be34abd777d058057a43a25037a4fcee8c6483687b6ec82ff16e20a490ec7997",
+      "installMode": "copy",
+      "skillPath": "skills/frameworks-on-cloudflare/SKILL.md",
+      "source": "cloudflare/skills",
+      "sourceType": "github"
+    },
+    "programmatic-seo": {
+      "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+      "computedHash": "f37db3caa28d6e8e7d4bc0b73e65db26cae7dfb15b53d97f58a0f2330bca545b",
+      "installMode": "copy",
+      "skillPath": "skills/programmatic-seo/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "schema": {
+      "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+      "computedHash": "f8704ea70fc7d7ff985b9d902e52bac2d455baa6678b803b4306c8afb99997b1",
+      "installMode": "copy",
+      "skillPath": "skills/schema/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "seo-audit": {
+      "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+      "computedHash": "387228e77445bde085ab9ed4041283af5209c412ad7e594f6b49cef4084d68ea",
+      "installMode": "copy",
+      "skillPath": "skills/seo-audit/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "site-architecture": {
+      "commit": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+      "computedHash": "b705d5e242192822cdb1aa2efb48f3efc1fe10cdb97f444066c37a5fd629db88",
+      "installMode": "copy",
+      "skillPath": "skills/site-architecture/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "tailwind-4-docs": {
+      "commit": "634ec184c36e495fae1d8cf7975df7e6969e3a89",
+      "computedHash": "263961b82698e3defdb26dd6a1b7328044517e67a3bbe91c1b33bb2a4273f4ee",
+      "installMode": "copy",
+      "skillPath": "skills/tailwind-4-docs/SKILL.md",
+      "source": "Lombiq/Tailwind-Agent-Skills",
+      "sourceType": "github"
+    },
+    "web-design-guidelines": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71",
+      "installMode": "copy",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    },
+    "web-perf": {
+      "commit": "26a7b484ceb2a820a38febe110d190e8cefc7913",
+      "computedHash": "2716bf9bfafe4d8407b55c5213a143aea248686c4af92f8b43fc35327eaae41d",
+      "installMode": "copy",
+      "skillPath": "skills/web-perf/SKILL.md",
+      "source": "cloudflare/skills",
+      "sourceType": "github"
+    },
+    "wrangler": {
+      "commit": "26a7b484ceb2a820a38febe110d190e8cefc7913",
+      "computedHash": "ad075f3a170f59c24e43a5334d9d29810b73782e213434fc6b1f7924954a8b60",
+      "installMode": "copy",
+      "skillPath": "skills/wrangler/SKILL.md",
+      "source": "cloudflare/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

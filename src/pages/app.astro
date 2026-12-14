@@ -1,0 +1,71 @@
+---
+import Base from '../layouts/Base.astro';
+const input = 'w-full rounded-lg border border-slate-300 px-3 py-2 dark:border-slate-700 dark:bg-slate-900';
+const btn = 'rounded-lg border border-slate-300 px-3 py-2 text-sm font-medium hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-900';
+---
+<Base title="My Prompts — Prompt Saver" description="Your private, local prompt library." noindex>
+  <section class="mx-auto max-w-6xl px-4 py-8">
+    <div class="flex flex-wrap items-center gap-3">
+      <h1 class="text-2xl font-extrabold">My prompts</h1>
+      <span id="count" class="text-sm text-slate-500" aria-live="polite"></span>
+      <div class="ml-auto flex flex-wrap gap-2">
+        <button id="theme" class={btn} type="button">Theme</button>
+        <button id="export" class={btn} type="button">Export JSON</button>
+        <label class={`${btn} cursor-pointer`}>Import JSON
+          <input id="import" type="file" accept="application/json,.json" class="sr-only" /></label>
+        <button id="new" class="rounded-lg bg-brand-600 px-4 py-2 text-sm font-semibold text-white hover:bg-brand-700" type="button">+ New prompt (N)</button>
+      </div>
+    </div>
+    <p class="mt-3 rounded-xl bg-amber-50 p-3 text-sm text-amber-900 dark:bg-amber-950 dark:text-amber-100">
+      Prompts are stored only in this browser. Clearing browser data can delete them — export a backup regularly.
+    </p>
+    <div class="mt-5 flex flex-wrap gap-3">
+      <input id="search" type="search" placeholder="Search prompts…  (Ctrl/Cmd+K)" aria-label="Search prompts" class={`${input} min-w-56 flex-1`} />
+      <select id="category" aria-label="Filter by category" class={input + ' w-auto'}><option value="">All categories</option></select>
+      <select id="sort" aria-label="Sort prompts" class={input + ' w-auto'}>
+        <option value="lastUsed">Recently used</option><option value="updated">Recently updated</option>
+        <option value="created">Newest</option><option value="title">Name A–Z</option>
+      </select>
+      <label class="flex items-center gap-2 text-sm"><input id="favonly" type="checkbox" /> Favorites only</label>
+    </div>
+    <div id="empty" class="mt-10 hidden rounded-2xl border border-dashed border-slate-300 p-10 text-center dark:border-slate-700">
+      <p class="font-semibold">No prompts yet</p>
+      <p class="mt-1 text-sm text-slate-500">Create your first prompt, or start with editable samples.</p>
+      <button id="samples" class="mt-4 rounded-lg bg-brand-600 px-4 py-2 text-sm font-semibold text-white" type="button">Add sample prompts</button>
+    </div>
+    <ul id="list" class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></ul>
+  </section>
+
+  <dialog id="editor" class="w-[min(92vw,560px)] rounded-2xl p-0 dark:bg-slate-950 dark:text-slate-100" aria-labelledby="editor-title">
+    <form id="editor-form" class="space-y-3 p-6" method="dialog">
+      <h2 id="editor-title" class="text-lg font-bold">Prompt</h2>
+      <label class="block text-sm font-medium">Title<input id="f-title" required maxlength="300" class={input} /></label>
+      <label class="block text-sm font-medium">Prompt text
+        <textarea id="f-text" required rows="7" class={input} placeholder="Use {variables} for fill-in parts"></textarea></label>
+      <p id="f-count" class="text-xs text-slate-500"></p>
+      <label class="block text-sm font-medium">Description (optional)<input id="f-desc" maxlength="1000" class={input} /></label>
+      <div class="grid grid-cols-2 gap-3">
+        <label class="block text-sm font-medium">Category<input id="f-category" maxlength="80" class={input} /></label>
+        <label class="block text-sm font-medium">Tags (comma separated)<input id="f-tags" class={input} /></label>
+      </div>
+      <label class="flex items-center gap-2 text-sm"><input id="f-fav" type="checkbox" /> Favorite</label>
+      <div class="flex justify-end gap-2 pt-2">
+        <button id="editor-cancel" class={btn} type="button">Cancel (Esc)</button>
+        <button class="rounded-lg bg-brand-600 px-4 py-2 text-sm font-semibold text-white" type="submit">Save (Ctrl/Cmd+Enter)</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="vars" class="w-[min(92vw,480px)] rounded-2xl p-0 dark:bg-slate-950 dark:text-slate-100" aria-labelledby="vars-title">
+    <form id="vars-form" class="space-y-3 p-6" method="dialog">
+      <h2 id="vars-title" class="text-lg font-bold">Fill in variables</h2>
+      <div id="vars-fields" class="space-y-3"></div>
+      <div class="flex justify-end gap-2 pt-2">
+        <button id="vars-cancel" class={btn} type="button">Cancel</button>
+        <button class="rounded-lg bg-brand-600 px-4 py-2 text-sm font-semibold text-white" type="submit">Copy prompt</button>
+      </div>
+    </form>
+  </dialog>
+  <p id="toast" class="pointer-events-none fixed bottom-5 left-1/2 -translate-x-1/2 rounded-full bg-slate-900 px-4 py-2 text-sm text-white opacity-0 transition dark:bg-white dark:text-slate-900" role="status" aria-live="polite"></p>
+  <script>import '../scripts/app.ts';</script>
+</Base>

@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Features — Prompt Saver" description="Prompt Saver features: local-first private storage, search, categories, tags, favorites, variables, keyboard shortcuts, JSON import and export.">
+  <section class="mx-auto max-w-3xl px-4 py-14">
+    <h1 class="text-3xl font-extrabold">Features</h1>
+    <ul class="mt-6 space-y-4 text-slate-700 dark:text-slate-200">
+      <li><strong>Local-first storage.</strong> IndexedDB in your browser; no account, no cloud database, no tracking of prompt content.</li>
+      <li><strong>Fast retrieval.</strong> Full-text search across titles, text, descriptions and tags; favorites filter; sort by recently used, updated, created or name.</li>
+      <li><strong>One-click copy</strong> with clear feedback and a manual-copy fallback if the browser blocks clipboard access.</li>
+      <li><strong>Variables.</strong> Write {'{topic}'} placeholders once, fill them in each time you copy.</li>
+      <li><strong>Keyboard shortcuts</strong> inside the app: Ctrl/Cmd+K search, N new prompt, / focus search, Enter copy selected, Ctrl/Cmd+Enter save, Esc close. Shortcuts work while Prompt Saver is open; it does not paste into other websites.</li>
+      <li><strong>Backup &amp; restore.</strong> Versioned JSON export/import with validation, so you can move browsers or devices.</li>
+      <li><strong>Light &amp; dark themes</strong>, mobile-friendly, accessible labels and focus states.</li>
+    </ul>
+    <a href="/app/" class="mt-8 inline-block rounded-xl bg-brand-600 px-6 py-3 font-semibold text-white hover:bg-brand-700">Try it free</a>
+  </section>
+</Base>

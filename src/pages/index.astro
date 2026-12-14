@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+const features = [
+  ['No signup, ever', 'Open the app and start saving. No account, no email, no subscription.'],
+  ['Private by design', 'Prompts are stored locally in your browser (IndexedDB). They are never sent to our servers, analytics or advertisers.'],
+  ['Copy in one click', 'Search, press Enter or click Copy, and paste into ChatGPT, Claude, Gemini, Copilot or any AI tool.'],
+  ['Organized your way', 'Categories, tags, favorites and recently-used sorting keep a growing library findable.'],
+  ['Reusable templates', 'Add {variables} like {topic} and fill them in at copy time.'],
+  ['Your backup, your control', 'Export and import your whole library as JSON anytime.'],
+];
+---
+<Base title="Prompt Saver — Free AI Prompt Manager, No Signup"
+  description="Save, organize, search and quickly copy your AI prompts. Free, private, local-first prompt manager for ChatGPT, Claude, Gemini and more. No account required.">
+  <section class="mx-auto max-w-6xl px-4 py-16 text-center">
+    <h1 class="text-4xl font-extrabold tracking-tight sm:text-5xl">Save your AI prompts.<br />Copy them anywhere.</h1>
+    <p class="mx-auto mt-5 max-w-2xl text-lg text-slate-600 dark:text-slate-300">
+      A free, privacy-friendly prompt manager that lives in your browser. Build one personal
+      prompt library for ChatGPT, Claude, Gemini, Perplexity, Copilot and every other AI tool —
+      no signup, no cloud account, no subscription.
+    </p>
+    <div class="mt-8 flex flex-wrap justify-center gap-3">
+      <a href="/app/" class="rounded-xl bg-brand-600 px-6 py-3 font-semibold text-white hover:bg-brand-700">Start saving prompts — free</a>
+      <a href="/features/" class="rounded-xl border border-slate-300 px-6 py-3 font-semibold hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-900">See features</a>
+    </div>
+    <p class="mt-4 text-sm text-slate-500">Works offline after first load · Keyboard friendly (Ctrl/Cmd+K) · Export anytime</p>
+  </section>
+  <section class="mx-auto grid max-w-6xl gap-4 px-4 pb-16 sm:grid-cols-2 lg:grid-cols-3" aria-label="Features">
+    {features.map(([h, p]) => (
+      <article class="rounded-2xl border border-slate-200 p-5 dark:border-slate-800">
+        <h2 class="font-bold">{h}</h2><p class="mt-2 text-sm text-slate-600 dark:text-slate-300">{p}</p>
+      </article>
+    ))}
+  </section>
+  <section class="mx-auto max-w-3xl px-4 pb-20">
+    <h2 class="text-2xl font-bold">How it works</h2>
+    <ol class="mt-4 list-decimal space-y-2 pl-6 text-slate-700 dark:text-slate-200">
+      <li>Save a prompt with a title, category and tags.</li>
+      <li>Search your library or press Ctrl/Cmd+K.</li>
+      <li>Click Copy (fill in any {`{variables}`} first), then paste into your AI tool.</li>
+    </ol>
+    <p class="mt-4 text-sm text-slate-500">Because prompts are stored only in this browser, clearing browser data can delete them. Export a JSON backup regularly — it takes one click.</p>
+  </section>
+</Base>
