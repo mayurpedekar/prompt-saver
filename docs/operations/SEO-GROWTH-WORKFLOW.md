@@ -1,0 +1,2 @@
+# SEO Growth Workflow
+Keyword discovery: Search Console, Semrush, Trends, autocomplete, related searches, competitor gaps — verified metrics labeled, qualitative labeled, nothing invented. Prioritize relevance/intent/product fit/demand/competition/authority/usefulness. GSC loop (post-launch): high-impression low-CTR, positions 4–20, uncovered queries, declines, indexing/canonical/crawl issues, cannibalization — improve existing pages before new ones. AEO/GEO: direct answers, definitions, examples, limitations, crawlable HTML, llms.txt auto-updates; no citation guarantees.
