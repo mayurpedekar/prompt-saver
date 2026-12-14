@@ -1,9 +1,10 @@
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
-import sitemap from '@astrojs/sitemap';
-// No `site` URL yet: domain not finalized (Phase 1 decision). Set it before launch for canonicals/sitemap.
+// Domain not finalized: PUBLIC_SITE_URL is set at launch to enable absolute
+// canonicals/sitemap/RSS URLs. Custom /sitemap.xml endpoint excludes
+// private (/app/) and noindex (/contact/) routes.
 export default defineConfig({
   output: 'static',
-  integrations: [sitemap({ filter: (page) => !page.includes('/app') })],
+  site: process.env.PUBLIC_SITE_URL || undefined,
   vite: { plugins: [tailwindcss()] },
 });

@@ -15,3 +15,4 @@
 - 2026-12-14 Phase 5: homepage targets 'ai prompt manager' not 'prompt saver' (brand collision/mixed intent); platform pages as blog guides not landing pages; template categories coding/seo/marketing/writing first; PWA PNG icons generated at build via sharp prebuild instead of committing binaries.
 - 2026-12-14 Phase 6: templates as JSON content collections (single source of truth); save-to-library by public template ID + trusted catalog + explicit confirmation; catalog lazy-loaded in app to protect bundle size.
 - 2026-12-14 Phase 7: blog/help as Markdown content collections; SVG article covers; contact page noindex until a real endpoint is supplied; blog/help keyword separation test-enforced.
+- 2026-12-14 Phase 8: PUBLIC_SITE_URL single switch for absolute URLs; AI search crawlers allowed, training crawlers disallowed; custom sitemap endpoint replaces integration.
