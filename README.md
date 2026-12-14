@@ -2,7 +2,7 @@
 
 A free, privacy-friendly web application to save, organize, search and quickly copy AI prompts.
 
-- **Status:** Phase 11 testing/baselines complete (browser verification pending, not deployed). Run `npm install && npm run dev`; test `npm test`; build `npm run build`.
+- **Status:** Phase 12 deployment blocked on remote robots.txt deletion; brand research complete (not deployed). Run `npm install && npm run dev`; test `npm test`; build `npm run build`.
 - **Target:** United States, English (US). Domain not yet finalized.
 - **Stack:** Astro (static-first) + TypeScript strict + Tailwind CSS v4; GitHub source of truth; Cloudflare Pages hosting.
 - **Privacy model:** local-first — prompts stored in the user's browser, no mandatory account, user-controlled backup/restore.
