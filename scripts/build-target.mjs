@@ -12,6 +12,7 @@ if (existsSync('public/robots.txt')) {
   process.exit(1);
 }
 const out = target === 'public' ? 'dist-public' : 'dist-app';
+execSync('node scripts/generate-icons.mjs', { stdio: 'inherit' }); // PWA icons (prebuild only hooks `npm run build`)
 execSync(`npx astro build --outDir ${out}`, { stdio: 'inherit', env: process.env });
 
 const CSP_PUBLIC = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'";
