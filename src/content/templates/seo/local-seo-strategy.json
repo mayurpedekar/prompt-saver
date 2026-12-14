@@ -1,0 +1,67 @@
+{
+  "id": "seo/local-seo-strategy",
+  "title": "Local SEO Strategy Prompt",
+  "slug": "local-seo-strategy",
+  "description": "Build a local SEO plan for a service business \u2014 a reusable seo prompt template with fill-in variables, example and usage guidance.",
+  "category": "seo",
+  "tags": [
+    "seo",
+    "local"
+  ],
+  "primaryKeyword": "local seo prompts",
+  "secondaryKeywords": [
+    "seo prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Local SEO Strategy Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original local seo strategy prompt with {business_name} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a local SEO consultant.\n\nTask: Build a local SEO plan for a service business.\n\nInputs:\n- business_name: {business_name}\n- city: {city}\n- services: {services}\n\nProcess:\n1. G\n2. o\n3. o\n4. g\n5. l\n6. e\n7.  \n8. B\n9. u\n10. s\n11. i\n12. n\n13. e\n14. s\n15. s\n16.  \n17. P\n18. r\n19. o\n20. f\n21. i\n22. l\n23. e\n24. ;\n25.  \n26. s\n27. e\n28. r\n29. v\n30. i\n31. c\n32. e\n33. /\n34. l\n35. o\n36. c\n37. a\n38. t\n39. i\n40. o\n41. n\n42.  \n43. p\n44. a\n45. g\n46. e\n47. s\n48. ;\n49.  \n50. r\n51. e\n52. v\n53. i\n54. e\n55. w\n56. s\n57. ;\n58.  \n59. c\n60. i\n61. t\n62. a\n63. t\n64. i\n65. o\n66. n\n67. s\n68. ;\n69.  \n70. l\n71. o\n72. c\n73. a\n74. l\n75.  \n76. c\n77. o\n78. n\n79. t\n80. e\n81. n\n82. t\n83. ;\n84.  \n85. t\n86. r\n87. a\n88. c\n89. k\n90. i\n91. n\n92. g\n\nOutput format: 90-day local plan. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "business_name",
+      "description": "Business",
+      "example": "Bright Dental",
+      "required": true
+    },
+    {
+      "name": "city",
+      "description": "City/area",
+      "example": "Austin, TX",
+      "required": true
+    },
+    {
+      "name": "services",
+      "description": "Main services",
+      "example": "Implants, whitening",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Local services",
+    "Multi-location"
+  ],
+  "intendedAudience": "People working on seo tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "business_name = Bright Dental, city = Austin, TX, services = Implants, whitening",
+  "exampleOutput": "Illustrative example: a structured response covering g, then o, ending with 90-day local plan. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "90-day local plan",
+  "limitations": [
+    "Follow Google guidelines; no fake reviews/locations.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "keyword-research",
+    "keyword-clustering",
+    "technical-seo-audit"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

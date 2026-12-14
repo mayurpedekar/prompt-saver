@@ -1,0 +1,61 @@
+{
+  "id": "marketing/customer-persona-research",
+  "title": "Customer Persona Research Prompt",
+  "slug": "customer-persona-research",
+  "description": "Build evidence-based customer personas \u2014 a reusable marketing prompt template with fill-in variables, example and usage guidance.",
+  "category": "marketing",
+  "tags": [
+    "marketing",
+    "customer"
+  ],
+  "primaryKeyword": "customer persona prompt",
+  "secondaryKeywords": [
+    "marketing prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Customer Persona Research Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original customer persona research prompt with {product} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a market researcher.\n\nTask: Build evidence-based customer personas.\n\nInputs:\n- product: {product}\n- market: {market}\n\nProcess:\n1. S\n2. e\n3. g\n4. m\n5. e\n6. n\n7. t\n8. s\n9. ;\n10.  \n11. j\n12. o\n13. b\n14. s\n15. /\n16. p\n17. a\n18. i\n19. n\n20. s\n21. /\n22. g\n23. a\n24. i\n25. n\n26. s\n27. ;\n28.  \n29. o\n30. b\n31. j\n32. e\n33. c\n34. t\n35. i\n36. o\n37. n\n38. s\n39. ;\n40.  \n41. m\n42. e\n43. s\n44. s\n45. a\n46. g\n47. i\n48. n\n49. g\n50.  \n51. a\n52. n\n53. g\n54. l\n55. e\n56. s\n57. ;\n58.  \n59. q\n60. u\n61. e\n62. s\n63. t\n64. i\n65. o\n66. n\n67. s\n68.  \n69. t\n70. o\n71.  \n72. v\n73. a\n74. l\n75. i\n76. d\n77. a\n78. t\n79. e\n80.  \n81. w\n82. i\n83. t\n84. h\n85.  \n86. r\n87. e\n88. a\n89. l\n90.  \n91. c\n92. u\n93. s\n94. t\n95. o\n96. m\n97. e\n98. r\n99. s\n\nOutput format: Persona profiles + validation plan. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "product",
+      "description": "Product",
+      "example": "Meal kit",
+      "required": true
+    },
+    {
+      "name": "market",
+      "description": "Market",
+      "example": "US suburbs",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Positioning",
+    "Ad targeting"
+  ],
+  "intendedAudience": "People working on marketing tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "product = Meal kit, market = US suburbs",
+  "exampleOutput": "Illustrative example: a structured response covering s, then e, ending with persona profiles + validation plan. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Persona profiles + validation plan",
+  "limitations": [
+    "Personas are hypotheses until validated.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "digital-marketing-strategy",
+    "social-media-content-planning",
+    "email-marketing-campaign"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

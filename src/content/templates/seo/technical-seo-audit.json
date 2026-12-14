@@ -1,0 +1,61 @@
+{
+  "id": "seo/technical-seo-audit",
+  "title": "Technical SEO Audit Prompt",
+  "slug": "technical-seo-audit",
+  "description": "Produce a technical SEO audit checklist and findings template \u2014 a reusable seo prompt template with fill-in variables, example and usage guidance.",
+  "category": "seo",
+  "tags": [
+    "seo",
+    "technical"
+  ],
+  "primaryKeyword": "technical seo prompts",
+  "secondaryKeywords": [
+    "seo prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Technical SEO Audit Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original technical seo audit prompt with {website_url} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a technical SEO auditor.\n\nTask: Produce a technical SEO audit checklist and findings template.\n\nInputs:\n- website_url: {website_url}\n- platform: {platform}\n\nProcess:\n1. C\n2. r\n3. a\n4. w\n5. l\n6. /\n7. i\n8. n\n9. d\n10. e\n11. x\n12. a\n13. t\n14. i\n15. o\n16. n\n17. ;\n18.  \n19. s\n20. p\n21. e\n22. e\n23. d\n24. /\n25. C\n26. W\n27. V\n28. ;\n29.  \n30. m\n31. o\n32. b\n33. i\n34. l\n35. e\n36. ;\n37.  \n38. s\n39. t\n40. r\n41. u\n42. c\n43. t\n44. u\n45. r\n46. e\n47. d\n48.  \n49. d\n50. a\n51. t\n52. a\n53. ;\n54.  \n55. i\n56. n\n57. t\n58. e\n59. r\n60. n\n61. a\n62. l\n63.  \n64. l\n65. i\n66. n\n67. k\n68. s\n69. ;\n70.  \n71. s\n72. e\n73. v\n74. e\n75. r\n76. i\n77. t\n78. y\n79.  \n80. +\n81.  \n82. f\n83. i\n84. x\n85.  \n86. s\n87. t\n88. e\n89. p\n90. s\n\nOutput format: Audit checklist with priorities. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "website_url",
+      "description": "Site",
+      "example": "example.com",
+      "required": true
+    },
+    {
+      "name": "platform",
+      "description": "CMS/stack",
+      "example": "WordPress",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Site health checks",
+    "Pre-launch QA"
+  ],
+  "intendedAudience": "People working on seo tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "website_url = example.com, platform = WordPress",
+  "exampleOutput": "Illustrative example: a structured response covering c, then r, ending with audit checklist with priorities. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Audit checklist with priorities",
+  "limitations": [
+    "Requires crawl data (GSC/Screaming Frog) for real findings.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "keyword-research",
+    "keyword-clustering",
+    "on-page-seo-optimization"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

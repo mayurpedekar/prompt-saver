@@ -1,0 +1,67 @@
+{
+  "id": "education/personalized-study-plan",
+  "title": "Personalized Study Plan Prompt",
+  "slug": "personalized-study-plan",
+  "description": "Build a spaced-repetition study plan \u2014 a reusable education prompt template with fill-in variables, example and usage guidance.",
+  "category": "education",
+  "tags": [
+    "education",
+    "study"
+  ],
+  "primaryKeyword": "study prompts",
+  "secondaryKeywords": [
+    "education prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Personalized Study Plan Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original personalized study plan prompt with {subject} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a learning coach.\n\nTask: Build a spaced-repetition study plan.\n\nInputs:\n- subject: {subject}\n- exam_date: {exam_date}\n- hours_per_day: {hours_per_day}\n\nProcess:\n1. T\n2. o\n3. p\n4. i\n5. c\n6.  \n7. s\n8. e\n9. q\n10. u\n11. e\n12. n\n13. c\n14. e\n15. ;\n16.  \n17. d\n18. a\n19. i\n20. l\n21. y\n22.  \n23. s\n24. e\n25. s\n26. s\n27. i\n28. o\n29. n\n30. s\n31. ;\n32.  \n33. a\n34. c\n35. t\n36. i\n37. v\n38. e\n39.  \n40. r\n41. e\n42. c\n43. a\n44. l\n45. l\n46.  \n47. t\n48. a\n49. s\n50. k\n51. s\n52. ;\n53.  \n54. r\n55. e\n56. v\n57. i\n58. e\n59. w\n60.  \n61. c\n62. h\n63. e\n64. c\n65. k\n66. p\n67. o\n68. i\n69. n\n70. t\n71. s\n72. ;\n73.  \n74. w\n75. e\n76. a\n77. k\n78. -\n79. s\n80. p\n81. o\n82. t\n83.  \n84. l\n85. o\n86. o\n87. p\n\nOutput format: Day-by-day plan. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "subject",
+      "description": "Subject",
+      "example": "Biology",
+      "required": true
+    },
+    {
+      "name": "exam_date",
+      "description": "Exam date",
+      "example": "In 4 weeks",
+      "required": true
+    },
+    {
+      "name": "hours_per_day",
+      "description": "Study time",
+      "example": "1 hour",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Exam prep",
+    "Self-learning"
+  ],
+  "intendedAudience": "People working on education tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "subject = Biology, exam_date = In 4 weeks, hours_per_day = 1 hour",
+  "exampleOutput": "Illustrative example: a structured response covering t, then o, ending with day-by-day plan. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Day-by-day plan",
+  "limitations": [
+    "Adjust based on practice results.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "concept-explanation",
+    "practice-question-generation",
+    "research-paper-analysis"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

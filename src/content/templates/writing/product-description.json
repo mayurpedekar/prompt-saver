@@ -1,0 +1,67 @@
+{
+  "id": "writing/product-description",
+  "title": "Product Description Prompt",
+  "slug": "product-description",
+  "description": "Write benefit-led product descriptions \u2014 a reusable writing prompt template with fill-in variables, example and usage guidance.",
+  "category": "writing",
+  "tags": [
+    "writing",
+    "product"
+  ],
+  "primaryKeyword": "product description prompts",
+  "secondaryKeywords": [
+    "writing prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Product Description Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original product description prompt with {product_name} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a ecommerce copywriter.\n\nTask: Write benefit-led product descriptions.\n\nInputs:\n- product_name: {product_name}\n- target_audience: {target_audience}\n- tone: {tone}\n\nProcess:\n1. H\n2. o\n3. o\n4. k\n5. ;\n6.  \n7. b\n8. e\n9. n\n10. e\n11. f\n12. i\n13. t\n14. s\n15.  \n16. o\n17. v\n18. e\n19. r\n20.  \n21. f\n22. e\n23. a\n24. t\n25. u\n26. r\n27. e\n28. s\n29. ;\n30.  \n31. s\n32. p\n33. e\n34. c\n35. s\n36.  \n37. s\n38. c\n39. a\n40. n\n41. n\n42. a\n43. b\n44. l\n45. y\n46. ;\n47.  \n48. o\n49. b\n50. j\n51. e\n52. c\n53. t\n54. i\n55. o\n56. n\n57.  \n58. h\n59. a\n60. n\n61. d\n62. l\n63. i\n64. n\n65. g\n66. ;\n67.  \n68. S\n69. E\n70. O\n71.  \n72. k\n73. e\n74. y\n75. w\n76. o\n77. r\n78. d\n79. s\n80.  \n81. n\n82. a\n83. t\n84. u\n85. r\n86. a\n87. l\n88. l\n89. y\n90. ;\n91.  \n92. s\n93. h\n94. o\n95. r\n96. t\n97.  \n98. +\n99.  \n100. l\n101. o\n102. n\n103. g\n104.  \n105. v\n106. e\n107. r\n108. s\n109. i\n110. o\n111. n\n112. s\n\nOutput format: Two description versions. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "product_name",
+      "description": "Product",
+      "example": "Ceramic pour-over set",
+      "required": true
+    },
+    {
+      "name": "target_audience",
+      "description": "Buyer",
+      "example": "Coffee enthusiasts",
+      "required": true
+    },
+    {
+      "name": "tone",
+      "description": "Tone",
+      "example": "Warm, premium",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Shopify stores",
+    "Marketplaces"
+  ],
+  "intendedAudience": "People working on writing tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "product_name = Ceramic pour-over set, target_audience = Coffee enthusiasts, tone = Warm, premium",
+  "exampleOutput": "Illustrative example: a structured response covering h, then o, ending with two description versions. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Two description versions",
+  "limitations": [
+    "Do not invent specs or reviews.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "blog-article-outline",
+    "professional-email-writing",
+    "content-rewriting"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

@@ -1,0 +1,61 @@
+{
+  "id": "seo/competitor-seo-analysis",
+  "title": "Competitor SEO Analysis Prompt",
+  "slug": "competitor-seo-analysis",
+  "description": "Analyze a competitor's content strategy and gaps \u2014 a reusable seo prompt template with fill-in variables, example and usage guidance.",
+  "category": "seo",
+  "tags": [
+    "seo",
+    "competitor"
+  ],
+  "primaryKeyword": "competitor seo analysis prompt",
+  "secondaryKeywords": [
+    "seo prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Competitor SEO Analysis Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original competitor seo analysis prompt with {your_website} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a competitive SEO analyst.\n\nTask: Analyze a competitor's content strategy and gaps.\n\nInputs:\n- your_website: {your_website}\n- competitor: {competitor}\n\nProcess:\n1. T\n2. o\n3. p\n4. i\n5. c\n6. s\n7.  \n8. t\n9. h\n10. e\n11. y\n12.  \n13. c\n14. o\n15. v\n16. e\n17. r\n18. ;\n19.  \n20. f\n21. o\n22. r\n23. m\n24. a\n25. t\n26. s\n27. ;\n28.  \n29. t\n30. o\n31. p\n32. i\n33. c\n34. a\n35. l\n36.  \n37. g\n38. a\n39. p\n40. s\n41. ;\n42.  \n43. d\n44. i\n45. f\n46. f\n47. e\n48. r\n49. e\n50. n\n51. t\n52. i\n53. a\n54. t\n55. i\n56. o\n57. n\n58.  \n59. a\n60. n\n61. g\n62. l\n63. e\n64. s\n65. ;\n66.  \n67. r\n68. e\n69. a\n70. l\n71. i\n72. s\n73. t\n74. i\n75. c\n76.  \n77. t\n78. a\n79. r\n80. g\n81. e\n82. t\n83. s\n84.  \n85. f\n86. o\n87. r\n88.  \n89. a\n90.  \n91. s\n92. m\n93. a\n94. l\n95. l\n96. e\n97. r\n98.  \n99. s\n100. i\n101. t\n102. e\n\nOutput format: Gap analysis + opportunity list. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "your_website",
+      "description": "Your site",
+      "example": "mysite.com",
+      "required": true
+    },
+    {
+      "name": "competitor",
+      "description": "Competitor",
+      "example": "rival.com",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Content strategy",
+    "Niche entry"
+  ],
+  "intendedAudience": "People working on seo tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "your_website = mysite.com, competitor = rival.com",
+  "exampleOutput": "Illustrative example: a structured response covering t, then o, ending with gap analysis + opportunity list. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Gap analysis + opportunity list",
+  "limitations": [
+    "Without tool data, traffic claims are speculation.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "keyword-research",
+    "keyword-clustering",
+    "technical-seo-audit"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

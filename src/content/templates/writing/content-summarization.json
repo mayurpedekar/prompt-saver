@@ -1,0 +1,61 @@
+{
+  "id": "writing/content-summarization",
+  "title": "Content Summarization Prompt",
+  "slug": "content-summarization",
+  "description": "Summarize long content faithfully \u2014 a reusable writing prompt template with fill-in variables, example and usage guidance.",
+  "category": "writing",
+  "tags": [
+    "writing",
+    "summarize"
+  ],
+  "primaryKeyword": "summarize text prompt",
+  "secondaryKeywords": [
+    "writing prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Content Summarization Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original content summarization prompt with {summary_length} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a research summarizer.\n\nTask: Summarize long content faithfully.\n\nInputs:\n- summary_length: {summary_length}\n- audience: {audience}\n\nProcess:\n1. K\n2. e\n3. y\n4.  \n5. c\n6. l\n7. a\n8. i\n9. m\n10. s\n11. ;\n12.  \n13. e\n14. v\n15. i\n16. d\n17. e\n18. n\n19. c\n20. e\n21. ;\n22.  \n23. c\n24. a\n25. v\n26. e\n27. a\n28. t\n29. s\n30. ;\n31.  \n32. a\n33. c\n34. t\n35. i\n36. o\n37. n\n38.  \n39. i\n40. t\n41. e\n42. m\n43. s\n44. ;\n45.  \n46. n\n47. o\n48.  \n49. a\n50. d\n51. d\n52. e\n53. d\n54.  \n55. f\n56. a\n57. c\n58. t\n59. s\n60. ;\n61.  \n62. q\n63. u\n64. o\n65. t\n66. e\n67.  \n68. s\n69. p\n70. a\n71. r\n72. i\n73. n\n74. g\n75. l\n76. y\n\nOutput format: Structured summary. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "summary_length",
+      "description": "Length",
+      "example": "5 bullet points",
+      "required": true
+    },
+    {
+      "name": "audience",
+      "description": "Reader",
+      "example": "Executive team",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Reports",
+    "Meeting notes"
+  ],
+  "intendedAudience": "People working on writing tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "summary_length = 5 bullet points, audience = Executive team",
+  "exampleOutput": "Illustrative example: a structured response covering k, then e, ending with structured summary. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Structured summary",
+  "limitations": [
+    "Verify critical numbers against source.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "blog-article-outline",
+    "professional-email-writing",
+    "content-rewriting"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

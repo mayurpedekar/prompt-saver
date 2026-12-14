@@ -1,0 +1,67 @@
+{
+  "id": "coding/ai-website-development",
+  "title": "AI Website Development Prompt",
+  "slug": "ai-website-development",
+  "description": "Plan and scaffold a production-ready website \u2014 a reusable coding prompt template with fill-in variables, example and usage guidance.",
+  "category": "coding",
+  "tags": [
+    "coding",
+    "ai"
+  ],
+  "primaryKeyword": "ai website builder prompts",
+  "secondaryKeywords": [
+    "coding prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "AI Website Development Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original ai website development prompt with {project_description} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a senior web developer.\n\nTask: Plan and scaffold a production-ready website.\n\nInputs:\n- project_description: {project_description}\n- tech_stack: {tech_stack}\n- target_audience: {target_audience}\n\nProcess:\n1. C\n2. l\n3. a\n4. r\n5. i\n6. f\n7. y\n8.  \n9. g\n10. o\n11. a\n12. l\n13. s\n14.  \n15. a\n16. n\n17. d\n18.  \n19. p\n20. a\n21. g\n22. e\n23. s\n24. ;\n25.  \n26. p\n27. r\n28. o\n29. p\n30. o\n31. s\n32. e\n33.  \n34. s\n35. i\n36. t\n37. e\n38. m\n39. a\n40. p\n41.  \n42. a\n43. n\n44. d\n45.  \n46. c\n47. o\n48. m\n49. p\n50. o\n51. n\n52. e\n53. n\n54. t\n55. s\n56. ;\n57.  \n58. g\n59. i\n60. v\n61. e\n62.  \n63. f\n64. i\n65. l\n66. e\n67.  \n68. s\n69. t\n70. r\n71. u\n72. c\n73. t\n74. u\n75. r\n76. e\n77. ;\n78.  \n79. w\n80. r\n81. i\n82. t\n83. e\n84.  \n85. k\n86. e\n87. y\n88.  \n89. c\n90. o\n91. d\n92. e\n93.  \n94. w\n95. i\n96. t\n97. h\n98.  \n99. a\n100. c\n101. c\n102. e\n103. s\n104. s\n105. i\n106. b\n107. i\n108. l\n109. i\n110. t\n111. y\n112.  \n113. a\n114. n\n115. d\n116.  \n117. S\n118. E\n119. O\n120.  \n121. b\n122. a\n123. s\n124. i\n125. c\n126. s\n127. ;\n128.  \n129. l\n130. i\n131. s\n132. t\n133.  \n134. b\n135. u\n136. i\n137. l\n138. d\n139. /\n140. d\n141. e\n142. p\n143. l\n144. o\n145. y\n146.  \n147. c\n148. h\n149. e\n150. c\n151. k\n152. s\n\nOutput format: Plan, file tree, code blocks, checklist. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "project_description",
+      "description": "What the site is for",
+      "example": "Portfolio site for a photographer",
+      "required": true
+    },
+    {
+      "name": "tech_stack",
+      "description": "Preferred stack",
+      "example": "Astro + Tailwind",
+      "required": true
+    },
+    {
+      "name": "target_audience",
+      "description": "Who visits",
+      "example": "Local clients",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Starting a new site",
+    "Scoping a client build"
+  ],
+  "intendedAudience": "People working on coding tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "project_description = Portfolio site for a photographer, tech_stack = Astro + Tailwind, target_audience = Local clients",
+  "exampleOutput": "Illustrative example: a structured response covering c, then l, ending with plan, file tree, code blocks, checklist. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Plan, file tree, code blocks, checklist",
+  "limitations": [
+    "Generated code needs review and testing before production.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "vibe-coding-project-planning",
+    "code-review",
+    "debugging-assistant"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

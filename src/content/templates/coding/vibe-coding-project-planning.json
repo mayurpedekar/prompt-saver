@@ -1,0 +1,67 @@
+{
+  "id": "coding/vibe-coding-project-planning",
+  "title": "Vibe Coding Project Planning Prompt",
+  "slug": "vibe-coding-project-planning",
+  "description": "Turn an app idea into a buildable step-by-step plan \u2014 a reusable coding prompt template with fill-in variables, example and usage guidance.",
+  "category": "coding",
+  "tags": [
+    "coding",
+    "vibe"
+  ],
+  "primaryKeyword": "vibe coding prompts",
+  "secondaryKeywords": [
+    "coding prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Vibe Coding Project Planning Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original vibe coding project planning prompt with {app_idea} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a product-minded coding mentor.\n\nTask: Turn an app idea into a buildable step-by-step plan.\n\nInputs:\n- app_idea: {app_idea}\n- skill_level: {skill_level}\n- time_budget: {time_budget}\n\nProcess:\n1. D\n2. e\n3. f\n4. i\n5. n\n6. e\n7.  \n8. M\n9. V\n10. P\n11.  \n12. s\n13. c\n14. o\n15. p\n16. e\n17. ;\n18.  \n19. b\n20. r\n21. e\n22. a\n23. k\n24.  \n25. i\n26. n\n27. t\n28. o\n29.  \n30. s\n31. m\n32. a\n33. l\n34. l\n35.  \n36. v\n37. e\n38. r\n39. i\n40. f\n41. i\n42. a\n43. b\n44. l\n45. e\n46.  \n47. s\n48. t\n49. e\n50. p\n51. s\n52. ;\n53.  \n54. s\n55. u\n56. g\n57. g\n58. e\n59. s\n60. t\n61.  \n62. p\n63. r\n64. o\n65. m\n66. p\n67. t\n68. s\n69.  \n70. f\n71. o\n72. r\n73.  \n74. e\n75. a\n76. c\n77. h\n78.  \n79. s\n80. t\n81. e\n82. p\n83. ;\n84.  \n85. f\n86. l\n87. a\n88. g\n89.  \n90. r\n91. i\n92. s\n93. k\n94. y\n95.  \n96. p\n97. a\n98. r\n99. t\n100. s\n101. ;\n102.  \n103. d\n104. e\n105. f\n106. i\n107. n\n108. e\n109.  \n110. d\n111. o\n112. n\n113. e\n114.  \n115. c\n116. r\n117. i\n118. t\n119. e\n120. r\n121. i\n122. a\n\nOutput format: MVP scope, step list with prompts, risks. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "app_idea",
+      "description": "Your app idea",
+      "example": "Habit tracker PWA",
+      "required": true
+    },
+    {
+      "name": "skill_level",
+      "description": "Your experience",
+      "example": "Beginner",
+      "required": true
+    },
+    {
+      "name": "time_budget",
+      "description": "Available time",
+      "example": "Two weekends",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "AI-assisted side projects",
+    "Learning by building"
+  ],
+  "intendedAudience": "People working on coding tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "app_idea = Habit tracker PWA, skill_level = Beginner, time_budget = Two weekends",
+  "exampleOutput": "Illustrative example: a structured response covering d, then e, ending with mvp scope, step list with prompts, risks. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "MVP scope, step list with prompts, risks",
+  "limitations": [
+    "Estimates are rough; validate feasibility early.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "ai-website-development",
+    "code-review",
+    "debugging-assistant"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

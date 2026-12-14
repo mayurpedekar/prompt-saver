@@ -1,0 +1,61 @@
+{
+  "id": "education/research-paper-analysis",
+  "title": "Research Paper Analysis Prompt",
+  "slug": "research-paper-analysis",
+  "description": "Analyze a paper critically \u2014 a reusable education prompt template with fill-in variables, example and usage guidance.",
+  "category": "education",
+  "tags": [
+    "education",
+    "research"
+  ],
+  "primaryKeyword": "research paper prompt",
+  "secondaryKeywords": [
+    "education prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Research Paper Analysis Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original research paper analysis prompt with {field} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a academic reading assistant.\n\nTask: Analyze a paper critically.\n\nInputs:\n- field: {field}\n- goal: {goal}\n\nProcess:\n1. Q\n2. u\n3. e\n4. s\n5. t\n6. i\n7. o\n8. n\n9. /\n10. m\n11. e\n12. t\n13. h\n14. o\n15. d\n16. s\n17. ;\n18.  \n19. f\n20. i\n21. n\n22. d\n23. i\n24. n\n25. g\n26. s\n27. ;\n28.  \n29. l\n30. i\n31. m\n32. i\n33. t\n34. a\n35. t\n36. i\n37. o\n38. n\n39. s\n40. ;\n41.  \n42. b\n43. i\n44. a\n45. s\n46.  \n47. c\n48. h\n49. e\n50. c\n51. k\n52. s\n53. ;\n54.  \n55. h\n56. o\n57. w\n58.  \n59. t\n60. o\n61.  \n62. c\n63. i\n64. t\n65. e\n66. /\n67. u\n68. s\n69. e\n70. ;\n71.  \n72. f\n73. o\n74. l\n75. l\n76. o\n77. w\n78. -\n79. u\n80. p\n81.  \n82. q\n83. u\n84. e\n85. s\n86. t\n87. i\n88. o\n89. n\n90. s\n\nOutput format: Structured critique. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "field",
+      "description": "Field",
+      "example": "Nutrition science",
+      "required": true
+    },
+    {
+      "name": "goal",
+      "description": "Goal",
+      "example": "Literature review",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Grad students",
+    "Researchers"
+  ],
+  "intendedAudience": "People working on education tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "field = Nutrition science, goal = Literature review",
+  "exampleOutput": "Illustrative example: a structured response covering q, then u, ending with structured critique. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Structured critique",
+  "limitations": [
+    "Read the original; AI may misread methods.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "personalized-study-plan",
+    "concept-explanation",
+    "practice-question-generation"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

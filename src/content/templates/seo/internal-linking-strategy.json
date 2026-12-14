@@ -1,0 +1,61 @@
+{
+  "id": "seo/internal-linking-strategy",
+  "title": "Internal Linking Strategy Prompt",
+  "slug": "internal-linking-strategy",
+  "description": "Design hub-and-spoke internal linking \u2014 a reusable seo prompt template with fill-in variables, example and usage guidance.",
+  "category": "seo",
+  "tags": [
+    "seo",
+    "internal"
+  ],
+  "primaryKeyword": "internal linking prompt",
+  "secondaryKeywords": [
+    "seo prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Internal Linking Strategy Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original internal linking strategy prompt with {website_structure} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a internal linking strategist.\n\nTask: Design hub-and-spoke internal linking.\n\nInputs:\n- website_structure: {website_structure}\n- pillar_topic: {pillar_topic}\n\nProcess:\n1. P\n2. i\n3. l\n4. l\n5. a\n6. r\n7. /\n8. s\n9. u\n10. p\n11. p\n12. o\n13. r\n14. t\n15. i\n16. n\n17. g\n18.  \n19. m\n20. a\n21. p\n22. ;\n23.  \n24. a\n25. n\n26. c\n27. h\n28. o\n29. r\n30.  \n31. t\n32. e\n33. x\n34. t\n35.  \n36. v\n37. a\n38. r\n39. i\n40. e\n41. t\n42. y\n43. ;\n44.  \n45. o\n46. r\n47. p\n48. h\n49. a\n50. n\n51.  \n52. f\n53. i\n54. x\n55. e\n56. s\n57. ;\n58.  \n59. l\n60. i\n61. n\n62. k\n63.  \n64. p\n65. l\n66. a\n67. c\n68. e\n69. m\n70. e\n71. n\n72. t\n73.  \n74. r\n75. u\n76. l\n77. e\n78. s\n79. ;\n80.  \n81. a\n82. u\n83. d\n84. i\n85. t\n86.  \n87. c\n88. a\n89. d\n90. e\n91. n\n92. c\n93. e\n\nOutput format: Link map + rules. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "website_structure",
+      "description": "Main sections",
+      "example": "Blog, Guides, Tools",
+      "required": true
+    },
+    {
+      "name": "pillar_topic",
+      "description": "Pillar",
+      "example": "Email marketing",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Large blogs",
+    "Topical authority"
+  ],
+  "intendedAudience": "People working on seo tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "website_structure = Blog, Guides, Tools, pillar_topic = Email marketing",
+  "exampleOutput": "Illustrative example: a structured response covering p, then i, ending with link map + rules. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Link map + rules",
+  "limitations": [
+    "Apply gradually; avoid exact-match spam.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "keyword-research",
+    "keyword-clustering",
+    "technical-seo-audit"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

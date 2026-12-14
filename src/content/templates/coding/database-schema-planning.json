@@ -1,0 +1,61 @@
+{
+  "id": "coding/database-schema-planning",
+  "title": "Database Schema Planning Prompt",
+  "slug": "database-schema-planning",
+  "description": "Design a normalized schema with relationships and indexes \u2014 a reusable coding prompt template with fill-in variables, example and usage guidance.",
+  "category": "coding",
+  "tags": [
+    "coding",
+    "database"
+  ],
+  "primaryKeyword": "database schema prompt",
+  "secondaryKeywords": [
+    "coding prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Database Schema Planning Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original database schema planning prompt with {app_description} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a database architect.\n\nTask: Design a normalized schema with relationships and indexes.\n\nInputs:\n- app_description: {app_description}\n- database_type: {database_type}\n\nProcess:\n1. E\n2. n\n3. t\n4. i\n5. t\n6. i\n7. e\n8. s\n9.  \n10. a\n11. n\n12. d\n13.  \n14. f\n15. i\n16. e\n17. l\n18. d\n19. s\n20. ;\n21.  \n22. r\n23. e\n24. l\n25. a\n26. t\n27. i\n28. o\n29. n\n30. s\n31. h\n32. i\n33. p\n34. s\n35. ;\n36.  \n37. c\n38. o\n39. n\n40. s\n41. t\n42. r\n43. a\n44. i\n45. n\n46. t\n47. s\n48. ;\n49.  \n50. i\n51. n\n52. d\n53. e\n54. x\n55. e\n56. s\n57.  \n58. f\n59. o\n60. r\n61.  \n62. l\n63. i\n64. k\n65. e\n66. l\n67. y\n68.  \n69. q\n70. u\n71. e\n72. r\n73. i\n74. e\n75. s\n76. ;\n77.  \n78. m\n79. i\n80. g\n81. r\n82. a\n83. t\n84. i\n85. o\n86. n\n87.  \n88. n\n89. o\n90. t\n91. e\n92. s\n93. ;\n94.  \n95. s\n96. a\n97. m\n98. p\n99. l\n100. e\n101.  \n102. q\n103. u\n104. e\n105. r\n106. i\n107. e\n108. s\n\nOutput format: Schema tables, ERD description, queries. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "app_description",
+      "description": "What the app stores",
+      "example": "Bookings for a salon",
+      "required": true
+    },
+    {
+      "name": "database_type",
+      "description": "Database",
+      "example": "PostgreSQL",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "New app data model",
+    "Refactoring storage"
+  ],
+  "intendedAudience": "People working on coding tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "app_description = Bookings for a salon, database_type = PostgreSQL",
+  "exampleOutput": "Illustrative example: a structured response covering e, then n, ending with schema tables, erd description, queries. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Schema tables, ERD description, queries",
+  "limitations": [
+    "Validate against real query patterns and scale.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "ai-website-development",
+    "vibe-coding-project-planning",
+    "code-review"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

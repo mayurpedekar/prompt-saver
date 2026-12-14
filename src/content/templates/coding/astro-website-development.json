@@ -1,0 +1,61 @@
+{
+  "id": "coding/astro-website-development",
+  "title": "Astro Website Development Prompt",
+  "slug": "astro-website-development",
+  "description": "Design an Astro site with content collections and static output \u2014 a reusable coding prompt template with fill-in variables, example and usage guidance.",
+  "category": "coding",
+  "tags": [
+    "coding",
+    "astro"
+  ],
+  "primaryKeyword": "astro development prompts",
+  "secondaryKeywords": [
+    "coding prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Astro Website Development Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original astro website development prompt with {site_type} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a Astro specialist.\n\nTask: Design an Astro site with content collections and static output.\n\nInputs:\n- site_type: {site_type}\n- features: {features}\n\nProcess:\n1. C\n2. h\n3. o\n4. o\n5. s\n6. e\n7.  \n8. r\n9. e\n10. n\n11. d\n12. e\n13. r\n14. i\n15. n\n16. g\n17.  \n18. m\n19. o\n20. d\n21. e\n22.  \n23. p\n24. e\n25. r\n26.  \n27. r\n28. o\n29. u\n30. t\n31. e\n32. ;\n33.  \n34. d\n35. e\n36. s\n37. i\n38. g\n39. n\n40.  \n41. c\n42. o\n43. l\n44. l\n45. e\n46. c\n47. t\n48. i\n49. o\n50. n\n51. s\n52. /\n53. s\n54. c\n55. h\n56. e\n57. m\n58. a\n59. s\n60. ;\n61.  \n62. c\n63. o\n64. m\n65. p\n66. o\n67. n\n68. e\n69. n\n70. t\n71.  \n72. p\n73. l\n74. a\n75. n\n76. ;\n77.  \n78. S\n79. E\n80. O\n81. /\n82. m\n83. e\n84. t\n85. a\n86.  \n87. s\n88. e\n89. t\n90. u\n91. p\n92. ;\n93.  \n94. p\n95. e\n96. r\n97. f\n98. o\n99. r\n100. m\n101. a\n102. n\n103. c\n104. e\n105.  \n106. b\n107. u\n108. d\n109. g\n110. e\n111. t\n\nOutput format: Architecture, schemas, component list. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "site_type",
+      "description": "Type of site",
+      "example": "Blog + landing pages",
+      "required": true
+    },
+    {
+      "name": "features",
+      "description": "Needed features",
+      "example": "MDX blog, sitemap, RSS",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Content sites",
+    "Marketing sites"
+  ],
+  "intendedAudience": "People working on coding tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "site_type = Blog + landing pages, features = MDX blog, sitemap, RSS",
+  "exampleOutput": "Illustrative example: a structured response covering c, then h, ending with architecture, schemas, component list. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Architecture, schemas, component list",
+  "limitations": [
+    "Check Astro version-specific APIs in official docs.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "ai-website-development",
+    "vibe-coding-project-planning",
+    "code-review"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

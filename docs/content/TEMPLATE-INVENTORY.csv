@@ -1,0 +1,41 @@
+id,title,category,url,primary_keyword,variables,featured,status,published_at
+business/business-plan-development,Business Plan Development Prompt,business,/templates/business/business-plan-development/,business plan prompt,2,False,published,2026-12-14
+business/market-research,Market Research Prompt,business,/templates/business/market-research/,research prompts,2,False,published,2026-12-14
+business/project-planning,Project Planning Prompt,business,/templates/business/project-planning/,project management prompts,3,False,published,2026-12-14
+business/swot-analysis,SWOT Analysis Prompt,business,/templates/business/swot-analysis/,swot analysis prompt,2,False,published,2026-12-14
+coding/ai-website-development,AI Website Development Prompt,coding,/templates/coding/ai-website-development/,ai website builder prompts,3,False,published,2026-12-14
+coding/api-documentation,API Documentation Prompt,coding,/templates/coding/api-documentation/,api documentation prompt,2,False,published,2026-12-14
+coding/astro-website-development,Astro Website Development Prompt,coding,/templates/coding/astro-website-development/,astro development prompts,2,False,published,2026-12-14
+coding/code-refactoring,Code Refactoring Prompt,coding,/templates/coding/code-refactoring/,code refactoring prompt,2,False,published,2026-12-14
+coding/code-review,Code Review Prompt,coding,/templates/coding/code-review/,ai prompts for code review,2,True,published,2026-12-14
+coding/database-schema-planning,Database Schema Planning Prompt,coding,/templates/coding/database-schema-planning/,database schema prompt,2,False,published,2026-12-14
+coding/debugging-assistant,Debugging Assistant Prompt,coding,/templates/coding/debugging-assistant/,ai prompts for debugging,3,False,published,2026-12-14
+coding/unit-test-generation,Unit Test Generation Prompt,coding,/templates/coding/unit-test-generation/,unit test prompt,2,False,published,2026-12-14
+coding/vibe-coding-project-planning,Vibe Coding Project Planning Prompt,coding,/templates/coding/vibe-coding-project-planning/,vibe coding prompts,3,False,published,2026-12-14
+coding/website-performance-optimization,Website Performance Optimization Prompt,coding,/templates/coding/website-performance-optimization/,website performance prompt,2,False,published,2026-12-14
+education/concept-explanation,Concept Explanation Prompt,education,/templates/education/concept-explanation/,explain concept prompt,2,False,published,2026-12-14
+education/personalized-study-plan,Personalized Study Plan Prompt,education,/templates/education/personalized-study-plan/,study prompts,3,False,published,2026-12-14
+education/practice-question-generation,Practice Question Generation Prompt,education,/templates/education/practice-question-generation/,quiz generator prompt,3,False,published,2026-12-14
+education/research-paper-analysis,Research Paper Analysis Prompt,education,/templates/education/research-paper-analysis/,research paper prompt,2,False,published,2026-12-14
+marketing/customer-persona-research,Customer Persona Research Prompt,marketing,/templates/marketing/customer-persona-research/,customer persona prompt,2,False,published,2026-12-14
+marketing/digital-marketing-strategy,Digital Marketing Strategy Prompt,marketing,/templates/marketing/digital-marketing-strategy/,digital marketing prompts,3,False,published,2026-12-14
+marketing/email-marketing-campaign,Email Marketing Campaign Prompt,marketing,/templates/marketing/email-marketing-campaign/,email marketing prompts,3,False,published,2026-12-14
+marketing/marketing-competitor-analysis,Marketing Competitor Analysis Prompt,marketing,/templates/marketing/marketing-competitor-analysis/,marketing competitor analysis,2,False,published,2026-12-14
+marketing/product-positioning,Product Positioning Prompt,marketing,/templates/marketing/product-positioning/,product positioning prompt,2,False,published,2026-12-14
+marketing/social-media-content-planning,Social Media Content Planning Prompt,marketing,/templates/marketing/social-media-content-planning/,social media prompts,3,False,published,2026-12-14
+seo/ai-search-visibility,AI Search Visibility Prompt,seo,/templates/seo/ai-search-visibility/,ai seo prompts,2,False,published,2026-12-14
+seo/competitor-seo-analysis,Competitor SEO Analysis Prompt,seo,/templates/seo/competitor-seo-analysis/,competitor seo analysis prompt,2,False,published,2026-12-14
+seo/internal-linking-strategy,Internal Linking Strategy Prompt,seo,/templates/seo/internal-linking-strategy/,internal linking prompt,2,False,published,2026-12-14
+seo/keyword-clustering,Keyword Clustering Prompt,seo,/templates/seo/keyword-clustering/,keyword clustering prompt,2,False,published,2026-12-14
+seo/keyword-research,Keyword Research Prompt,seo,/templates/seo/keyword-research/,keyword research prompts,3,True,published,2026-12-14
+seo/local-seo-strategy,Local SEO Strategy Prompt,seo,/templates/seo/local-seo-strategy/,local seo prompts,3,False,published,2026-12-14
+seo/meta-title-description,Meta Title & Description Prompt,seo,/templates/seo/meta-title-description/,meta description prompt,2,False,published,2026-12-14
+seo/on-page-seo-optimization,On-Page SEO Optimization Prompt,seo,/templates/seo/on-page-seo-optimization/,content optimization prompts,2,False,published,2026-12-14
+seo/seo-content-brief,SEO Content Brief Prompt,seo,/templates/seo/seo-content-brief/,seo content brief prompt,2,False,published,2026-12-14
+seo/technical-seo-audit,Technical SEO Audit Prompt,seo,/templates/seo/technical-seo-audit/,technical seo prompts,2,False,published,2026-12-14
+writing/blog-article-outline,Blog Article Outline Prompt,writing,/templates/writing/blog-article-outline/,blog writing prompts,3,True,published,2026-12-14
+writing/content-rewriting,Content Rewriting Prompt,writing,/templates/writing/content-rewriting/,rewrite prompt template,2,False,published,2026-12-14
+writing/content-summarization,Content Summarization Prompt,writing,/templates/writing/content-summarization/,summarize text prompt,2,False,published,2026-12-14
+writing/product-description,Product Description Prompt,writing,/templates/writing/product-description/,product description prompts,3,False,published,2026-12-14
+writing/professional-email-writing,Professional Email Writing Prompt,writing,/templates/writing/professional-email-writing/,professional email prompts,3,True,published,2026-12-14
+writing/proofreading-editing,Proofreading & Editing Prompt,writing,/templates/writing/proofreading-editing/,proofreading prompt,2,False,published,2026-12-14

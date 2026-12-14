@@ -2,8 +2,8 @@
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
 import { BRAND } from '../lib/brand';
-interface Props { title: string; description: string; noindex?: boolean; shell?: boolean }
-const { title, description, noindex = false, shell = true } = Astro.props;
+interface Props { title: string; description: string; noindex?: boolean; shell?: boolean; jsonLd?: object }
+const { title, description, noindex = false, shell = true, jsonLd } = Astro.props;
 ---
 <!doctype html>
 <html lang="en-US">
@@ -14,6 +14,10 @@ const { title, description, noindex = false, shell = true } = Astro.props;
   <meta name="description" content={description} />
   {noindex && <meta name="robots" content="noindex, nofollow" />}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:type" content="website" />
+  {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   <script is:inline>
     const t = localStorage.getItem('ps-theme');
     if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches))
@@ -27,6 +31,7 @@ const { title, description, noindex = false, shell = true } = Astro.props;
       <nav class="mx-auto flex max-w-6xl items-center gap-5 px-4 py-3" aria-label="Main">
         <a href="/" aria-label={`${BRAND.name} home`}><Logo /></a>
         <a href="/features/" class="hidden text-sm text-ink-2 hover:text-ink sm:block">Features</a>
+        <a href="/templates/" class="hidden text-sm text-ink-2 hover:text-ink sm:block">Templates</a>
         <a href="/#how" class="hidden text-sm text-ink-2 hover:text-ink sm:block">How it works</a>
         <a href="/#faq" class="hidden text-sm text-ink-2 hover:text-ink sm:block">FAQ</a>
         <a href="/app/" class="btn btn-primary ml-auto">Open App</a>
@@ -40,6 +45,7 @@ const { title, description, noindex = false, shell = true } = Astro.props;
         <span>© {new Date().getFullYear()} {BRAND.name}. Your prompts stay in your browser.</span>
         <a href="/" class="hover:text-ink">Home</a>
         <a href="/features/" class="hover:text-ink">Features</a>
+        <a href="/templates/" class="hover:text-ink">Template Library</a>
         <a href="/app/" class="hover:text-ink">Open App</a>
         <a href="/privacy-policy/" class="hover:text-ink">Privacy Policy</a>
         <a href="/terms/" class="hover:text-ink">Terms</a>

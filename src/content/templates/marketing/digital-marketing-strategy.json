@@ -1,0 +1,67 @@
+{
+  "id": "marketing/digital-marketing-strategy",
+  "title": "Digital Marketing Strategy Prompt",
+  "slug": "digital-marketing-strategy",
+  "description": "Create a channel strategy matched to budget and audience \u2014 a reusable marketing prompt template with fill-in variables, example and usage guidance.",
+  "category": "marketing",
+  "tags": [
+    "marketing",
+    "digital"
+  ],
+  "primaryKeyword": "digital marketing prompts",
+  "secondaryKeywords": [
+    "marketing prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Digital Marketing Strategy Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original digital marketing strategy prompt with {business_name} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a growth marketing strategist.\n\nTask: Create a channel strategy matched to budget and audience.\n\nInputs:\n- business_name: {business_name}\n- target_audience: {target_audience}\n- budget: {budget}\n\nProcess:\n1. A\n2. u\n3. d\n4. i\n5. e\n6. n\n7. c\n8. e\n9.  \n10. i\n11. n\n12. s\n13. i\n14. g\n15. h\n16. t\n17. ;\n18.  \n19. c\n20. h\n21. a\n22. n\n23. n\n24. e\n25. l\n26.  \n27. s\n28. e\n29. l\n30. e\n31. c\n32. t\n33. i\n34. o\n35. n\n36.  \n37. w\n38. i\n39. t\n40. h\n41.  \n42. r\n43. a\n44. t\n45. i\n46. o\n47. n\n48. a\n49. l\n50. e\n51. ;\n52.  \n53. 9\n54. 0\n55. -\n56. d\n57. a\n58. y\n59.  \n60. e\n61. x\n62. p\n63. e\n64. r\n65. i\n66. m\n67. e\n68. n\n69. t\n70. s\n71. ;\n72.  \n73. K\n74. P\n75. I\n76. s\n77. ;\n78.  \n79. w\n80. h\n81. a\n82. t\n83.  \n84. t\n85. o\n86.  \n87. s\n88. t\n89. o\n90. p\n91.  \n92. d\n93. o\n94. i\n95. n\n96. g\n\nOutput format: Strategy + experiment backlog. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "business_name",
+      "description": "Business",
+      "example": "FitMeal",
+      "required": true
+    },
+    {
+      "name": "target_audience",
+      "description": "Audience",
+      "example": "Busy parents",
+      "required": true
+    },
+    {
+      "name": "budget",
+      "description": "Monthly budget",
+      "example": "$1,000",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "SMB marketing",
+    "Launch planning"
+  ],
+  "intendedAudience": "People working on marketing tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "business_name = FitMeal, target_audience = Busy parents, budget = $1,000",
+  "exampleOutput": "Illustrative example: a structured response covering a, then u, ending with strategy + experiment backlog. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Strategy + experiment backlog",
+  "limitations": [
+    "Validate channels with small tests first.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "social-media-content-planning",
+    "email-marketing-campaign",
+    "customer-persona-research"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

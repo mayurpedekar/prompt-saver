@@ -1,0 +1,61 @@
+{
+  "id": "marketing/marketing-competitor-analysis",
+  "title": "Marketing Competitor Analysis Prompt",
+  "slug": "marketing-competitor-analysis",
+  "description": "Compare messaging, offers and channels \u2014 a reusable marketing prompt template with fill-in variables, example and usage guidance.",
+  "category": "marketing",
+  "tags": [
+    "marketing",
+    "marketing"
+  ],
+  "primaryKeyword": "marketing competitor analysis",
+  "secondaryKeywords": [
+    "marketing prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Marketing Competitor Analysis Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original marketing competitor analysis prompt with {your_brand} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a competitive marketing analyst.\n\nTask: Compare messaging, offers and channels.\n\nInputs:\n- your_brand: {your_brand}\n- competitor: {competitor}\n\nProcess:\n1. P\n2. o\n3. s\n4. i\n5. t\n6. i\n7. o\n8. n\n9. i\n10. n\n11. g\n12.  \n13. c\n14. o\n15. m\n16. p\n17. a\n18. r\n19. i\n20. s\n21. o\n22. n\n23. ;\n24.  \n25. o\n26. f\n27. f\n28. e\n29. r\n30. /\n31. p\n32. r\n33. i\n34. c\n35. i\n36. n\n37. g\n38. ;\n39.  \n40. c\n41. o\n42. n\n43. t\n44. e\n45. n\n46. t\n47.  \n48. t\n49. h\n50. e\n51. m\n52. e\n53. s\n54. ;\n55.  \n56. g\n57. a\n58. p\n59. s\n60. ;\n61.  \n62. b\n63. o\n64. r\n65. r\n66. o\n67. w\n68. a\n69. b\n70. l\n71. e\n72.  \n73. t\n74. a\n75. c\n76. t\n77. i\n78. c\n79. s\n80.  \n81. (\n82. n\n83. o\n84. t\n85.  \n86. c\n87. o\n88. p\n89. y\n90. i\n91. n\n92. g\n93. )\n\nOutput format: Comparison table + opportunities. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "your_brand",
+      "description": "Your brand",
+      "example": "MyTool",
+      "required": true
+    },
+    {
+      "name": "competitor",
+      "description": "Competitor",
+      "example": "RivalTool",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Strategy reviews",
+    "Campaign planning"
+  ],
+  "intendedAudience": "People working on marketing tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "your_brand = MyTool, competitor = RivalTool",
+  "exampleOutput": "Illustrative example: a structured response covering p, then o, ending with comparison table + opportunities. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Comparison table + opportunities",
+  "limitations": [
+    "Use public information only.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "digital-marketing-strategy",
+    "social-media-content-planning",
+    "email-marketing-campaign"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

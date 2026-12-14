@@ -1,0 +1,61 @@
+{
+  "id": "writing/proofreading-editing",
+  "title": "Proofreading & Editing Prompt",
+  "slug": "proofreading-editing",
+  "description": "Proofread and lightly edit while preserving voice \u2014 a reusable writing prompt template with fill-in variables, example and usage guidance.",
+  "category": "writing",
+  "tags": [
+    "writing",
+    "proofreading"
+  ],
+  "primaryKeyword": "proofreading prompt",
+  "secondaryKeywords": [
+    "writing prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Proofreading & Editing Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original proofreading & editing prompt with {document_type} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a professional proofreader.\n\nTask: Proofread and lightly edit while preserving voice.\n\nInputs:\n- document_type: {document_type}\n- english_variant: {english_variant}\n\nProcess:\n1. G\n2. r\n3. a\n4. m\n5. m\n6. a\n7. r\n8. /\n9. p\n10. u\n11. n\n12. c\n13. t\n14. u\n15. a\n16. t\n17. i\n18. o\n19. n\n20. ;\n21.  \n22. c\n23. l\n24. a\n25. r\n26. i\n27. t\n28. y\n29.  \n30. f\n31. i\n32. x\n33. e\n34. s\n35. ;\n36.  \n37. c\n38. o\n39. n\n40. s\n41. i\n42. s\n43. t\n44. e\n45. n\n46. c\n47. y\n48. ;\n49.  \n50. l\n51. i\n52. s\n53. t\n54.  \n55. s\n56. i\n57. g\n58. n\n59. i\n60. f\n61. i\n62. c\n63. a\n64. n\n65. t\n66.  \n67. c\n68. h\n69. a\n70. n\n71. g\n72. e\n73. s\n74. ;\n75.  \n76. k\n77. e\n78. e\n79. p\n80.  \n81. a\n82. u\n83. t\n84. h\n85. o\n86. r\n87.  \n88. v\n89. o\n90. i\n91. c\n92. e\n\nOutput format: Edited text + change list. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "document_type",
+      "description": "Type",
+      "example": "Cover letter",
+      "required": true
+    },
+    {
+      "name": "english_variant",
+      "description": "Variant",
+      "example": "US English",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Applications",
+    "Reports"
+  ],
+  "intendedAudience": "People working on writing tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "document_type = Cover letter, english_variant = US English",
+  "exampleOutput": "Illustrative example: a structured response covering g, then r, ending with edited text + change list. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Edited text + change list",
+  "limitations": [
+    "Final human review recommended.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "blog-article-outline",
+    "professional-email-writing",
+    "content-rewriting"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

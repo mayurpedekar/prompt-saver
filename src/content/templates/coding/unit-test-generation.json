@@ -1,0 +1,61 @@
+{
+  "id": "coding/unit-test-generation",
+  "title": "Unit Test Generation Prompt",
+  "slug": "unit-test-generation",
+  "description": "Generate meaningful unit tests including edge cases \u2014 a reusable coding prompt template with fill-in variables, example and usage guidance.",
+  "category": "coding",
+  "tags": [
+    "coding",
+    "unit"
+  ],
+  "primaryKeyword": "unit test prompt",
+  "secondaryKeywords": [
+    "coding prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Unit Test Generation Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original unit test generation prompt with {programming_language} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a test engineer.\n\nTask: Generate meaningful unit tests including edge cases.\n\nInputs:\n- programming_language: {programming_language}\n- function_description: {function_description}\n\nProcess:\n1. H\n2. a\n3. p\n4. p\n5. y\n6.  \n7. p\n8. a\n9. t\n10. h\n11. s\n12. ;\n13.  \n14. b\n15. o\n16. u\n17. n\n18. d\n19. a\n20. r\n21. y\n22.  \n23. v\n24. a\n25. l\n26. u\n27. e\n28. s\n29. ;\n30.  \n31. e\n32. r\n33. r\n34. o\n35. r\n36.  \n37. c\n38. a\n39. s\n40. e\n41. s\n42. ;\n43.  \n44. m\n45. o\n46. c\n47. k\n48. s\n49.  \n50. o\n51. n\n52. l\n53. y\n54.  \n55. w\n56. h\n57. e\n58. r\n59. e\n60.  \n61. n\n62. e\n63. e\n64. d\n65. e\n66. d\n67. ;\n68.  \n69. r\n70. e\n71. a\n72. d\n73. a\n74. b\n75. l\n76. e\n77.  \n78. n\n79. a\n80. m\n81. e\n82. s\n83. ;\n84.  \n85. n\n86. o\n87.  \n88. i\n89. m\n90. p\n91. l\n92. e\n93. m\n94. e\n95. n\n96. t\n97. a\n98. t\n99. i\n100. o\n101. n\n102. -\n103. d\n104. e\n105. t\n106. a\n107. i\n108. l\n109.  \n110. a\n111. s\n112. s\n113. e\n114. r\n115. t\n116. i\n117. o\n118. n\n119. s\n\nOutput format: Test file with grouped cases. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "programming_language",
+      "description": "Language/framework",
+      "example": "TypeScript + Vitest",
+      "required": true
+    },
+    {
+      "name": "function_description",
+      "description": "What to test",
+      "example": "Price calculator with discounts",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Raising coverage",
+    "TDD practice"
+  ],
+  "intendedAudience": "People working on coding tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "programming_language = TypeScript + Vitest, function_description = Price calculator with discounts",
+  "exampleOutput": "Illustrative example: a structured response covering h, then a, ending with test file with grouped cases. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Test file with grouped cases",
+  "limitations": [
+    "Run tests; generated expectations can be wrong.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "ai-website-development",
+    "vibe-coding-project-planning",
+    "code-review"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

@@ -1,0 +1,116 @@
+---
+import Base from '../../../layouts/Base.astro';
+import TemplateCard from '../../../components/templates/TemplateCard.astro';
+import { getCollection } from 'astro:content';
+import { CATEGORIES, type CategoryKey } from '../../../lib/templates/categories';
+export async function getStaticPaths() {
+  const all = (await getCollection('templates')).map(e => e.data).filter(t => !t.draft);
+  return all.map(t => ({ params: { category: t.category, slug: t.slug }, props: { t, all } }));
+}
+const { t, all } = Astro.props;
+const cat = CATEGORIES[t.category as CategoryKey];
+const related = t.relatedTemplates
+  .map(s => all.find(x => x.slug === s && x.category === t.category))
+  .filter(Boolean).slice(0, 4);
+const jsonLd = { '@context': 'https://schema.org', '@type': 'WebPage', name: t.title,
+  description: t.metaDescription, datePublished: t.publishedAt, dateModified: t.updatedAt,
+  breadcrumb: { '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home' },
+    { '@type': 'ListItem', position: 2, name: 'Templates' },
+    { '@type': 'ListItem', position: 3, name: cat.name },
+    { '@type': 'ListItem', position: 4, name: t.title } ] } };
+---
+<Base title={t.seoTitle} description={t.metaDescription} jsonLd={jsonLd}>
+  <article class="mx-auto max-w-4xl px-4 py-12">
+    <nav aria-label="Breadcrumb" class="text-sm text-muted">
+      <a href="/" class="hover:text-ink">Home</a> / <a href="/templates/" class="hover:text-ink">Templates</a> /
+      <a href={`/templates/${t.category}/`} class="hover:text-ink">{cat.name}</a> / {t.title}
+    </nav>
+    <h1 class="mt-3 text-3xl font-bold tracking-tight">{t.title}</h1>
+    <p class="mt-3 text-ink-2">{t.description}</p>
+    <p class="mt-2 text-ink-2"><strong>Who should use it:</strong> {t.intendedAudience}.
+      It solves the blank-page problem for this task by giving your AI assistant a clear role,
+      your specific inputs, and a defined output structure.</p>
+
+    <h2 class="mt-10 text-xl font-bold">Customize the variables</h2>
+    <div class="mt-3 grid gap-3 sm:grid-cols-2">
+      {t.variables.map(v => (
+        <label class="block text-sm font-medium">{`{${v.name}}`} <span class="font-normal text-muted">— {v.description}{v.required ? ' (required)' : ''}</span>
+          <input class="input mt-1" data-var={v.name} placeholder={v.example} />
+        </label>))}
+    </div>
+
+    <h2 class="mt-8 text-xl font-bold">The prompt</h2>
+    <pre id="tpl-preview" class="card mt-3 overflow-x-auto whitespace-pre-wrap p-5 text-sm leading-relaxed">{t.prompt}</pre>
+    <div class="mt-4 flex flex-wrap gap-2">
+      <button id="copy-custom" class="btn btn-primary" type="button">Copy customized prompt</button>
+      <button id="copy-original" class="btn" type="button">Copy original template</button>
+      <button id="reset-vars" class="btn" type="button">Reset values</button>
+      <a class="btn" href={`/app/?template=${encodeURIComponent(t.id)}`}>Save to my library</a>
+    </div>
+    <p id="copy-status" class="mt-2 text-sm text-muted" role="status" aria-live="polite"></p>
+    <p class="mt-1 text-xs text-muted">Saving opens your private Prompt Saver workspace with only this
+      template's public ID — your customized values and existing prompts are never sent anywhere.</p>
+
+    <h2 class="mt-10 text-xl font-bold">How to use it</h2>
+    <ol class="mt-2 list-decimal space-y-1 pl-5 text-ink-2">
+      {t.instructions.map(s => <li>{s}</li>)}
+    </ol>
+
+    <h2 class="mt-10 text-xl font-bold">Practical example</h2>
+    <p class="mt-2 text-ink-2"><strong>Example input:</strong> {t.exampleInput}</p>
+    <p class="mt-2 text-ink-2"><strong>Illustrative output:</strong> {t.exampleOutput}</p>
+
+    <h2 class="mt-10 text-xl font-bold">Best use cases</h2>
+    <ul class="mt-2 list-disc space-y-1 pl-5 text-ink-2">{t.useCases.map(u => <li>{u}</li>)}</ul>
+
+    <h2 class="mt-10 text-xl font-bold">Expected output</h2>
+    <p class="mt-2 text-ink-2">{t.expectedOutput}.</p>
+
+    <h2 class="mt-10 text-xl font-bold">Limitations</h2>
+    <ul class="mt-2 list-disc space-y-1 pl-5 text-ink-2">{t.limitations.map(l => <li>{l}</li>)}</ul>
+
+    <div class="card mt-12 p-6">
+      <h2 class="text-xl font-bold">Reuse this prompt in one click</h2>
+      <p class="mt-2 text-ink-2">Save it to your private Prompt Saver library and copy it anytime with
+        keyboard shortcuts — stored only in your browser, no account needed.</p>
+      <a class="btn btn-primary mt-4" href={`/app/?template=${encodeURIComponent(t.id)}`}>Save to my library</a>
+    </div>
+
+    <h2 class="mt-12 text-xl font-bold">Related {cat.name.toLowerCase()} templates</h2>
+    <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {related.map(r => <TemplateCard t={r} />)}
+    </div>
+    <p class="mt-6 text-sm"><a class="text-accent hover:underline" href={`/templates/${t.category}/`}>
+      ← All {cat.name} prompt templates</a></p>
+  </article>
+  <script define:vars={{ prompt: t.prompt }}>
+    const preview = document.getElementById('tpl-preview');
+    const status = document.getElementById('copy-status');
+    const inputs = [...document.querySelectorAll('[data-var]')];
+    function customized() {
+      let out = prompt;
+      for (const i of inputs) if (i.value.trim()) out = out.split('{' + i.dataset.var + '}').join(i.value);
+      return out;
+    }
+    function render() { preview.textContent = customized(); }
+    inputs.forEach(i => i.addEventListener('input', render));
+    async function copy(text, label) {
+      try { await navigator.clipboard.writeText(text); status.textContent = label + ' copied to clipboard.'; }
+      catch {
+        const ta = document.createElement('textarea');
+        ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.append(ta); ta.select();
+        let ok = false; try { ok = document.execCommand('copy'); } catch {}
+        ta.remove();
+        status.textContent = ok ? label + ' copied to clipboard.'
+          : 'Clipboard blocked — select the prompt text above and copy manually.';
+      }
+    }
+    document.getElementById('copy-custom').addEventListener('click', () => copy(customized(), 'Customized prompt'));
+    document.getElementById('copy-original').addEventListener('click', () => copy(prompt, 'Original template'));
+    document.getElementById('reset-vars').addEventListener('click', () => {
+      inputs.forEach(i => (i.value = '')); render(); status.textContent = 'Values reset.';
+    });
+  </script>
+</Base>

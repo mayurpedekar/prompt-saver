@@ -1,0 +1,61 @@
+{
+  "id": "seo/keyword-clustering",
+  "title": "Keyword Clustering Prompt",
+  "slug": "keyword-clustering",
+  "description": "Cluster keywords into pages without cannibalization \u2014 a reusable seo prompt template with fill-in variables, example and usage guidance.",
+  "category": "seo",
+  "tags": [
+    "seo",
+    "keyword"
+  ],
+  "primaryKeyword": "keyword clustering prompt",
+  "secondaryKeywords": [
+    "seo prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Keyword Clustering Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original keyword clustering prompt with {seed_topic} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a SEO content architect.\n\nTask: Cluster keywords into pages without cannibalization.\n\nInputs:\n- seed_topic: {seed_topic}\n- site_type: {site_type}\n\nProcess:\n1. G\n2. r\n3. o\n4. u\n5. p\n6.  \n7. b\n8. y\n9.  \n10. s\n11. h\n12. a\n13. r\n14. e\n15. d\n16.  \n17. i\n18. n\n19. t\n20. e\n21. n\n22. t\n23. ;\n24.  \n25. o\n26. n\n27. e\n28.  \n29. p\n30. r\n31. i\n32. m\n33. a\n34. r\n35. y\n36.  \n37. p\n38. e\n39. r\n40.  \n41. p\n42. a\n43. g\n44. e\n45. ;\n46.  \n47. h\n48. u\n49. b\n50. /\n51. s\n52. u\n53. p\n54. p\n55. o\n56. r\n57. t\n58. i\n59. n\n60. g\n61.  \n62. s\n63. t\n64. r\n65. u\n66. c\n67. t\n68. u\n69. r\n70. e\n71. ;\n72.  \n73. i\n74. n\n75. t\n76. e\n77. r\n78. n\n79. a\n80. l\n81.  \n82. l\n83. i\n84. n\n85. k\n86. s\n87. ;\n88.  \n89. m\n90. e\n91. r\n92. g\n93. e\n94.  \n95. n\n96. e\n97. a\n98. r\n99. -\n100. d\n101. u\n102. p\n103. l\n104. i\n105. c\n106. a\n107. t\n108. e\n109. s\n\nOutput format: Cluster map with page assignments. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "seed_topic",
+      "description": "Core topic",
+      "example": "Email marketing",
+      "required": true
+    },
+    {
+      "name": "site_type",
+      "description": "Site type",
+      "example": "SaaS blog",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Editorial planning",
+    "Site restructuring"
+  ],
+  "intendedAudience": "People working on seo tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "seed_topic = Email marketing, site_type = SaaS blog",
+  "exampleOutput": "Illustrative example: a structured response covering g, then r, ending with cluster map with page assignments. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Cluster map with page assignments",
+  "limitations": [
+    "Validate clusters against live SERPs.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "keyword-research",
+    "technical-seo-audit",
+    "on-page-seo-optimization"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

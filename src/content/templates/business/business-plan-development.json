@@ -1,0 +1,61 @@
+{
+  "id": "business/business-plan-development",
+  "title": "Business Plan Development Prompt",
+  "slug": "business-plan-development",
+  "description": "Draft a lean business plan \u2014 a reusable business prompt template with fill-in variables, example and usage guidance.",
+  "category": "business",
+  "tags": [
+    "business",
+    "business"
+  ],
+  "primaryKeyword": "business plan prompt",
+  "secondaryKeywords": [
+    "business prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Business Plan Development Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original business plan development prompt with {business_idea} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a startup advisor.\n\nTask: Draft a lean business plan.\n\nInputs:\n- business_idea: {business_idea}\n- target_market: {target_market}\n\nProcess:\n1. P\n2. r\n3. o\n4. b\n5. l\n6. e\n7. m\n8. /\n9. c\n10. u\n11. s\n12. t\n13. o\n14. m\n15. e\n16. r\n17. ;\n18.  \n19. o\n20. f\n21. f\n22. e\n23. r\n24. ;\n25.  \n26. r\n27. e\n28. v\n29. e\n30. n\n31. u\n32. e\n33.  \n34. m\n35. o\n36. d\n37. e\n38. l\n39. ;\n40.  \n41. g\n42. o\n43. -\n44. t\n45. o\n46. -\n47. m\n48. a\n49. r\n50. k\n51. e\n52. t\n53. ;\n54.  \n55. c\n56. o\n57. s\n58. t\n59. s\n60. ;\n61.  \n62. r\n63. i\n64. s\n65. k\n66. s\n67. ;\n68.  \n69. 9\n70. 0\n71. -\n72. d\n73. a\n74. y\n75.  \n76. m\n77. i\n78. l\n79. e\n80. s\n81. t\n82. o\n83. n\n84. e\n85. s\n86. ;\n87.  \n88. a\n89. s\n90. s\n91. u\n92. m\n93. p\n94. t\n95. i\n96. o\n97. n\n98. s\n99.  \n100. t\n101. o\n102.  \n103. t\n104. e\n105. s\n106. t\n\nOutput format: Lean plan document. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "business_idea",
+      "description": "Idea",
+      "example": "Mobile bike repair",
+      "required": true
+    },
+    {
+      "name": "target_market",
+      "description": "Market",
+      "example": "Urban commuters",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Founders",
+    "Loan prep"
+  ],
+  "intendedAudience": "People working on business tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "business_idea = Mobile bike repair, target_market = Urban commuters",
+  "exampleOutput": "Illustrative example: a structured response covering p, then r, ending with lean plan document. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Lean plan document",
+  "limitations": [
+    "Financials need real numbers, not AI estimates.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "market-research",
+    "swot-analysis",
+    "project-planning"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

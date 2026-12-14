@@ -1,0 +1,67 @@
+{
+  "id": "writing/professional-email-writing",
+  "title": "Professional Email Writing Prompt",
+  "slug": "professional-email-writing",
+  "description": "Draft a clear professional email \u2014 a reusable writing prompt template with fill-in variables, example and usage guidance.",
+  "category": "writing",
+  "tags": [
+    "writing",
+    "professional"
+  ],
+  "primaryKeyword": "professional email prompts",
+  "secondaryKeywords": [
+    "writing prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Professional Email Writing Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original professional email writing prompt with {purpose} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a business communication coach.\n\nTask: Draft a clear professional email.\n\nInputs:\n- purpose: {purpose}\n- tone: {tone}\n- recipient: {recipient}\n\nProcess:\n1. S\n2. u\n3. b\n4. j\n5. e\n6. c\n7. t\n8.  \n9. o\n10. p\n11. t\n12. i\n13. o\n14. n\n15. s\n16. ;\n17.  \n18. c\n19. o\n20. n\n21. c\n22. i\n23. s\n24. e\n25.  \n26. b\n27. o\n28. d\n29. y\n30. ;\n31.  \n32. c\n33. l\n34. e\n35. a\n36. r\n37.  \n38. a\n39. s\n40. k\n41. ;\n42.  \n43. p\n44. o\n45. l\n46. i\n47. t\n48. e\n49.  \n50. c\n51. l\n52. o\n53. s\n54. e\n55. ;\n56.  \n57. s\n58. h\n59. o\n60. r\n61. t\n62. e\n63. r\n64.  \n65. a\n66. l\n67. t\n68. e\n69. r\n70. n\n71. a\n72. t\n73. i\n74. v\n75. e\n76.  \n77. v\n78. e\n79. r\n80. s\n81. i\n82. o\n83. n\n\nOutput format: Email draft + variant. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "purpose",
+      "description": "Email goal",
+      "example": "Request deadline extension",
+      "required": true
+    },
+    {
+      "name": "tone",
+      "description": "Tone",
+      "example": "Polite, confident",
+      "required": true
+    },
+    {
+      "name": "recipient",
+      "description": "Recipient",
+      "example": "My manager",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Work email",
+    "Outreach"
+  ],
+  "intendedAudience": "People working on writing tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "purpose = Request deadline extension, tone = Polite, confident, recipient = My manager",
+  "exampleOutput": "Illustrative example: a structured response covering s, then u, ending with email draft + variant. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Email draft + variant",
+  "limitations": [
+    "Review names/dates before sending.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "blog-article-outline",
+    "content-rewriting",
+    "product-description"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": true,
+  "draft": false
+}

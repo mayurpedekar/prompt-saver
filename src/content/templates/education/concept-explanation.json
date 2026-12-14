@@ -1,0 +1,61 @@
+{
+  "id": "education/concept-explanation",
+  "title": "Concept Explanation Prompt",
+  "slug": "concept-explanation",
+  "description": "Explain a concept clearly with examples \u2014 a reusable education prompt template with fill-in variables, example and usage guidance.",
+  "category": "education",
+  "tags": [
+    "education",
+    "explain"
+  ],
+  "primaryKeyword": "explain concept prompt",
+  "secondaryKeywords": [
+    "education prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Concept Explanation Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original concept explanation prompt with {concept} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a patient teacher.\n\nTask: Explain a concept clearly with examples.\n\nInputs:\n- concept: {concept}\n- level: {level}\n\nProcess:\n1. S\n2. i\n3. m\n4. p\n5. l\n6. e\n7.  \n8. d\n9. e\n10. f\n11. i\n12. n\n13. i\n14. t\n15. i\n16. o\n17. n\n18. ;\n19.  \n20. a\n21. n\n22. a\n23. l\n24. o\n25. g\n26. y\n27. ;\n28.  \n29. w\n30. o\n31. r\n32. k\n33. e\n34. d\n35.  \n36. e\n37. x\n38. a\n39. m\n40. p\n41. l\n42. e\n43. ;\n44.  \n45. c\n46. o\n47. m\n48. m\n49. o\n50. n\n51.  \n52. m\n53. i\n54. s\n55. c\n56. o\n57. n\n58. c\n59. e\n60. p\n61. t\n62. i\n63. o\n64. n\n65. s\n66. ;\n67.  \n68. 3\n69.  \n70. c\n71. h\n72. e\n73. c\n74. k\n75.  \n76. q\n77. u\n78. e\n79. s\n80. t\n81. i\n82. o\n83. n\n84. s\n\nOutput format: Explanation + quiz. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "concept",
+      "description": "Concept",
+      "example": "Photosynthesis",
+      "required": true
+    },
+    {
+      "name": "level",
+      "description": "Level",
+      "example": "Middle school",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Students",
+    "Teachers"
+  ],
+  "intendedAudience": "People working on education tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "concept = Photosynthesis, level = Middle school",
+  "exampleOutput": "Illustrative example: a structured response covering s, then i, ending with explanation + quiz. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Explanation + quiz",
+  "limitations": [
+    "Verify technical accuracy for advanced topics.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "personalized-study-plan",
+    "practice-question-generation",
+    "research-paper-analysis"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

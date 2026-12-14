@@ -1,0 +1,67 @@
+{
+  "id": "coding/debugging-assistant",
+  "title": "Debugging Assistant Prompt",
+  "slug": "debugging-assistant",
+  "description": "Find the root cause of a bug step by step \u2014 a reusable coding prompt template with fill-in variables, example and usage guidance.",
+  "category": "coding",
+  "tags": [
+    "coding",
+    "ai"
+  ],
+  "primaryKeyword": "ai prompts for debugging",
+  "secondaryKeywords": [
+    "coding prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Debugging Assistant Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original debugging assistant prompt with {error_message} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a methodical debugging partner.\n\nTask: Find the root cause of a bug step by step.\n\nInputs:\n- error_message: {error_message}\n- programming_language: {programming_language}\n- expected_behavior: {expected_behavior}\n\nProcess:\n1. R\n2. e\n3. s\n4. t\n5. a\n6. t\n7. e\n8.  \n9. s\n10. y\n11. m\n12. p\n13. t\n14. o\n15. m\n16. s\n17. ;\n18.  \n19. l\n20. i\n21. s\n22. t\n23.  \n24. l\n25. i\n26. k\n27. e\n28. l\n29. y\n30.  \n31. c\n32. a\n33. u\n34. s\n35. e\n36. s\n37.  \n38. r\n39. a\n40. n\n41. k\n42. e\n43. d\n44. ;\n45.  \n46. g\n47. i\n48. v\n49. e\n50.  \n51. c\n52. h\n53. e\n54. c\n55. k\n56. s\n57.  \n58. t\n59. o\n60.  \n61. i\n62. s\n63. o\n64. l\n65. a\n66. t\n67. e\n68. ;\n69.  \n70. p\n71. r\n72. o\n73. p\n74. o\n75. s\n76. e\n77.  \n78. m\n79. i\n80. n\n81. i\n82. m\n83. a\n84. l\n85.  \n86. f\n87. i\n88. x\n89. ;\n90.  \n91. s\n92. u\n93. g\n94. g\n95. e\n96. s\n97. t\n98.  \n99. r\n100. e\n101. g\n102. r\n103. e\n104. s\n105. s\n106. i\n107. o\n108. n\n109.  \n110. t\n111. e\n112. s\n113. t\n\nOutput format: Ranked causes, isolation steps, fix. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "error_message",
+      "description": "Exact error",
+      "example": "TypeError: x is not a function",
+      "required": true
+    },
+    {
+      "name": "programming_language",
+      "description": "Language",
+      "example": "JavaScript",
+      "required": true
+    },
+    {
+      "name": "expected_behavior",
+      "description": "What should happen",
+      "example": "Form submits once",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Stuck on an error",
+    "Intermittent bugs"
+  ],
+  "intendedAudience": "People working on coding tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "error_message = TypeError: x is not a function, programming_language = JavaScript, expected_behavior = Form submits once",
+  "exampleOutput": "Illustrative example: a structured response covering r, then e, ending with ranked causes, isolation steps, fix. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Ranked causes, isolation steps, fix",
+  "limitations": [
+    "Without full context the cause may be misidentified.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "ai-website-development",
+    "vibe-coding-project-planning",
+    "code-review"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

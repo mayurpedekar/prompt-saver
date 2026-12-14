@@ -684,6 +684,23 @@ void (async () => {
     toast(`${expired.length} expired Trash prompt(s) permanently removed`);
   }
   render();
+  // Save-to-library: public pages pass only a template ID; validate against
+  // the trusted catalog, preview, and require explicit confirmation.
+  const tplId = new URLSearchParams(location.search).get('template');
+  if (tplId) {
+    history.replaceState(null, '', location.pathname);
+    const { findCatalogTemplate } = await import('../lib/templates/catalog');
+    const tpl = findCatalogTemplate(tplId);
+    if (!tpl) toast('That template link is not valid');
+    else if (active().some(x => x.title === tpl.title && x.text === tpl.prompt))
+      toast(`"${tpl.title}" is already in your library`);
+    else if (confirm(`Save "${tpl.title}" to your private library?\n\n${tpl.description}`)) {
+      const saved = newPrompt({ title: tpl.title, text: tpl.prompt,
+        description: tpl.description, category: tpl.category, tags: tpl.tags });
+      await save(saved, false); toast(`Saved "${tpl.title}" to your library`);
+      select(saved, true);
+    }
+  }
   if (navigator.storage?.persist) void navigator.storage.persist();
   const offlineEl = $('offline');
   const syncOffline = () => offlineEl.classList.toggle('hidden', navigator.onLine);

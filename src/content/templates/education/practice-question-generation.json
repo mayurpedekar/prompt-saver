@@ -1,0 +1,67 @@
+{
+  "id": "education/practice-question-generation",
+  "title": "Practice Question Generation Prompt",
+  "slug": "practice-question-generation",
+  "description": "Generate practice questions with answer key \u2014 a reusable education prompt template with fill-in variables, example and usage guidance.",
+  "category": "education",
+  "tags": [
+    "education",
+    "quiz"
+  ],
+  "primaryKeyword": "quiz generator prompt",
+  "secondaryKeywords": [
+    "education prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Practice Question Generation Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original practice question generation prompt with {subject} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a assessment designer.\n\nTask: Generate practice questions with answer key.\n\nInputs:\n- subject: {subject}\n- difficulty: {difficulty}\n- question_count: {question_count}\n\nProcess:\n1. V\n2. a\n3. r\n4. i\n5. e\n6. d\n7.  \n8. f\n9. o\n10. r\n11. m\n12. a\n13. t\n14. s\n15. ;\n16.  \n17. p\n18. l\n19. a\n20. u\n21. s\n22. i\n23. b\n24. l\n25. e\n26.  \n27. d\n28. i\n29. s\n30. t\n31. r\n32. a\n33. c\n34. t\n35. o\n36. r\n37. s\n38. ;\n39.  \n40. e\n41. x\n42. p\n43. l\n44. a\n45. n\n46. a\n47. t\n48. i\n49. o\n50. n\n51. s\n52. ;\n53.  \n54. d\n55. i\n56. f\n57. f\n58. i\n59. c\n60. u\n61. l\n62. t\n63. y\n64.  \n65. l\n66. a\n67. b\n68. e\n69. l\n70. s\n71. ;\n72.  \n73. n\n74. o\n75.  \n76. t\n77. r\n78. i\n79. c\n80. k\n81.  \n82. q\n83. u\n84. e\n85. s\n86. t\n87. i\n88. o\n89. n\n90. s\n\nOutput format: Questions + explained key. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "subject",
+      "description": "Subject",
+      "example": "World history",
+      "required": true
+    },
+    {
+      "name": "difficulty",
+      "description": "Difficulty",
+      "example": "Mixed",
+      "required": true
+    },
+    {
+      "name": "question_count",
+      "description": "Count",
+      "example": "10",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Revision",
+    "Classroom"
+  ],
+  "intendedAudience": "People working on education tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "subject = World history, difficulty = Mixed, question_count = 10",
+  "exampleOutput": "Illustrative example: a structured response covering v, then a, ending with questions + explained key. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Questions + explained key",
+  "limitations": [
+    "Check answers before use.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "personalized-study-plan",
+    "concept-explanation",
+    "research-paper-analysis"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

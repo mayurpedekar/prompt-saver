@@ -1,0 +1,67 @@
+{
+  "id": "marketing/social-media-content-planning",
+  "title": "Social Media Content Planning Prompt",
+  "slug": "social-media-content-planning",
+  "description": "Plan a month of posts with hooks and formats \u2014 a reusable marketing prompt template with fill-in variables, example and usage guidance.",
+  "category": "marketing",
+  "tags": [
+    "marketing",
+    "social"
+  ],
+  "primaryKeyword": "social media prompts",
+  "secondaryKeywords": [
+    "marketing prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Social Media Content Planning Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original social media content planning prompt with {platform} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a social media strategist.\n\nTask: Plan a month of posts with hooks and formats.\n\nInputs:\n- platform: {platform}\n- niche: {niche}\n- posting_frequency: {posting_frequency}\n\nProcess:\n1. C\n2. o\n3. n\n4. t\n5. e\n6. n\n7. t\n8.  \n9. p\n10. i\n11. l\n12. l\n13. a\n14. r\n15. s\n16. ;\n17.  \n18. c\n19. a\n20. l\n21. e\n22. n\n23. d\n24. a\n25. r\n26. ;\n27.  \n28. h\n29. o\n30. o\n31. k\n32.  \n33. f\n34. o\n35. r\n36. m\n37. u\n38. l\n39. a\n40. s\n41. ;\n42.  \n43. r\n44. e\n45. p\n46. u\n47. r\n48. p\n49. o\n50. s\n51. i\n52. n\n53. g\n54.  \n55. p\n56. l\n57. a\n58. n\n59. ;\n60.  \n61. e\n62. n\n63. g\n64. a\n65. g\n66. e\n67. m\n68. e\n69. n\n70. t\n71.  \n72. p\n73. r\n74. o\n75. m\n76. p\n77. t\n78. s\n79. ;\n80.  \n81. m\n82. e\n83. t\n84. r\n85. i\n86. c\n87. s\n88.  \n89. t\n90. o\n91.  \n92. w\n93. a\n94. t\n95. c\n96. h\n\nOutput format: 30-day calendar. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "platform",
+      "description": "Platform",
+      "example": "LinkedIn",
+      "required": true
+    },
+    {
+      "name": "niche",
+      "description": "Niche",
+      "example": "B2B SaaS",
+      "required": true
+    },
+    {
+      "name": "posting_frequency",
+      "description": "Cadence",
+      "example": "3x/week",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Creator planning",
+    "Brand accounts"
+  ],
+  "intendedAudience": "People working on marketing tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "platform = LinkedIn, niche = B2B SaaS, posting_frequency = 3x/week",
+  "exampleOutput": "Illustrative example: a structured response covering c, then o, ending with 30-day calendar. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "30-day calendar",
+  "limitations": [
+    "Adapt to platform culture; avoid engagement bait.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "digital-marketing-strategy",
+    "email-marketing-campaign",
+    "customer-persona-research"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

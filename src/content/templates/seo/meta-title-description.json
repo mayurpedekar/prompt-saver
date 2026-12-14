@@ -1,0 +1,61 @@
+{
+  "id": "seo/meta-title-description",
+  "title": "Meta Title & Description Prompt",
+  "slug": "meta-title-description",
+  "description": "Write meta titles and descriptions that earn clicks honestly \u2014 a reusable seo prompt template with fill-in variables, example and usage guidance.",
+  "category": "seo",
+  "tags": [
+    "seo",
+    "meta"
+  ],
+  "primaryKeyword": "meta description prompt",
+  "secondaryKeywords": [
+    "seo prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Meta Title & Description Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original meta title & description prompt with {page_topic} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a SEO copywriter.\n\nTask: Write meta titles and descriptions that earn clicks honestly.\n\nInputs:\n- page_topic: {page_topic}\n- target_keyword: {target_keyword}\n\nProcess:\n1. 1\n2. 0\n3.  \n4. v\n5. a\n6. r\n7. i\n8. a\n9. n\n10. t\n11. s\n12.  \n13. w\n14. i\n15. t\n16. h\n17. i\n18. n\n19.  \n20. l\n21. e\n22. n\n23. g\n24. t\n25. h\n26.  \n27. l\n28. i\n29. m\n30. i\n31. t\n32. s\n33. ;\n34.  \n35. i\n36. n\n37. t\n38. e\n39. n\n40. t\n41.  \n42. m\n43. a\n44. t\n45. c\n46. h\n47. ;\n48.  \n49. n\n50. o\n51.  \n52. c\n53. l\n54. i\n55. c\n56. k\n57. b\n58. a\n59. i\n60. t\n61. ;\n62.  \n63. i\n64. n\n65. c\n66. l\n67. u\n68. d\n69. e\n70.  \n71. b\n72. e\n73. n\n74. e\n75. f\n76. i\n77. t\n78.  \n79. +\n80.  \n81. d\n82. i\n83. f\n84. f\n85. e\n86. r\n87. e\n88. n\n89. t\n90. i\n91. a\n92. t\n93. o\n94. r\n95. ;\n96.  \n97. n\n98. o\n99. t\n100. e\n101.  \n102. c\n103. h\n104. a\n105. r\n106. a\n107. c\n108. t\n109. e\n110. r\n111.  \n112. c\n113. o\n114. u\n115. n\n116. t\n117. s\n\nOutput format: Variant table with counts. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "page_topic",
+      "description": "Page topic",
+      "example": "Pricing page for invoicing app",
+      "required": true
+    },
+    {
+      "name": "target_keyword",
+      "description": "Keyword",
+      "example": "online invoicing software",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "New pages",
+    "CTR improvement"
+  ],
+  "intendedAudience": "People working on seo tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "page_topic = Pricing page for invoicing app, target_keyword = online invoicing software",
+  "exampleOutput": "Illustrative example: a structured response covering 1, then 0, ending with variant table with counts. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Variant table with counts",
+  "limitations": [
+    "Google may rewrite titles/descriptions.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "keyword-research",
+    "keyword-clustering",
+    "technical-seo-audit"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

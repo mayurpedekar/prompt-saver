@@ -1,0 +1,90 @@
+---
+import Base from '../../layouts/Base.astro';
+import TemplateCard from '../../components/templates/TemplateCard.astro';
+import { getCollection } from 'astro:content';
+import { CATEGORIES } from '../../lib/templates/categories';
+const all = (await getCollection('templates')).map(e => e.data).filter(t => !t.draft)
+  .sort((a, b) => a.title.localeCompare(b.title));
+const featured = all.filter(t => t.featured);
+const counts = Object.fromEntries(Object.keys(CATEGORIES).map(c =>
+  [c, all.filter(t => t.category === c).length]));
+const jsonLd = { '@context': 'https://schema.org', '@type': 'CollectionPage',
+  name: 'AI Prompt Library', description: 'Free original AI prompt templates with fill-in variables.',
+  mainEntity: { '@type': 'ItemList', numberOfItems: all.length,
+    itemListElement: all.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.title })) } };
+---
+<Base title="AI Prompt Library — Free Copy-Ready Prompt Templates"
+  description={`Browse ${all.length} original AI prompt templates for coding, SEO, marketing, writing, business and education. Fill in variables, copy, and save to your private library.`}
+  jsonLd={jsonLd}>
+  <section class="mx-auto max-w-6xl px-4 py-12">
+    <nav aria-label="Breadcrumb" class="text-sm text-muted"><a href="/" class="hover:text-ink">Home</a> / Templates</nav>
+    <h1 class="mt-3 text-3xl font-bold tracking-tight">AI prompt templates you can reuse</h1>
+    <p class="mt-3 max-w-3xl text-ink-2">A free library of {all.length} original, copy-ready prompt templates.
+      Each one includes fill-in <code>{'{variables}'}</code>, a practical example, and honest limitations.
+      Copy a template into ChatGPT, Claude, Gemini or any AI assistant — or save it to your private,
+      local Prompt Saver library. No signup, and your saved prompts never leave your browser.</p>
+    <div class="mt-6 flex flex-wrap gap-2">
+      <input id="tpl-search" type="search" placeholder="Search templates…" aria-label="Search templates" class="input min-w-56 flex-1" />
+      <select id="tpl-cat" aria-label="Filter by category" class="input w-auto">
+        <option value="">All categories</option>
+        {Object.entries(CATEGORIES).map(([k, c]) => <option value={k}>{c.name} ({counts[k]})</option>)}
+      </select>
+    </div>
+    <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {Object.entries(CATEGORIES).map(([k, c]) => (
+        <a href={`/templates/${k}/`} class="card p-5 hover:border-accent">
+          <h2 class="font-bold">{c.name} prompts</h2>
+          <p class="mt-1 text-sm text-ink-2">{c.description}</p>
+          <p class="mt-2 text-sm font-medium text-accent">{counts[k]} templates →</p>
+        </a>))}
+    </div>
+    <h2 class="mt-12 text-2xl font-bold tracking-tight">Featured templates</h2>
+    <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {featured.map(t => <TemplateCard t={t} />)}
+    </div>
+    <h2 class="mt-12 text-2xl font-bold tracking-tight">All templates</h2>
+    <p id="tpl-count" class="mt-1 text-sm text-muted" aria-live="polite"></p>
+    <div id="tpl-grid" class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {all.map(t => <TemplateCard t={t} />)}
+    </div>
+    <p id="tpl-empty" class="card mt-4 hidden border-dashed p-8 text-center text-muted">
+      No templates match. Try a different search or category.</p>
+    <div class="card mt-12 p-6">
+      <h2 class="text-xl font-bold">How to use these templates</h2>
+      <ol class="mt-2 list-decimal space-y-1 pl-5 text-ink-2">
+        <li>Open a template and fill in its variables with your details.</li>
+        <li>Copy the customized prompt and paste it into your AI assistant.</li>
+        <li>Review the output — verify facts before acting on them.</li>
+        <li>Save templates you reuse to your private library for one-click copying later.</li>
+      </ol>
+      <a href="/app/" class="btn btn-primary mt-4">Open Prompt Saver</a>
+    </div>
+    <div class="mt-10 space-y-3">
+      <h2 class="text-xl font-bold">Frequently asked questions</h2>
+      <details class="card p-4"><summary class="cursor-pointer font-medium">Are these templates free?</summary>
+        <p class="mt-2 text-ink-2">Yes. Every template is free to copy and adapt for your own work.</p></details>
+      <details class="card p-4"><summary class="cursor-pointer font-medium">Do they work with ChatGPT, Claude and Gemini?</summary>
+        <p class="mt-2 text-ink-2">They are plain-text prompts designed to work in any AI assistant. Prompt Saver does not integrate directly with those services — you copy and paste.</p></details>
+      <details class="card p-4"><summary class="cursor-pointer font-medium">Where do saved templates go?</summary>
+        <p class="mt-2 text-ink-2">Into your private library in this browser's local storage. Nothing is uploaded.</p></details>
+    </div>
+  </section>
+  <script>
+    const search = document.getElementById('tpl-search') as HTMLInputElement;
+    const cat = document.getElementById('tpl-cat') as HTMLSelectElement;
+    const cards = [...document.querySelectorAll<HTMLElement>('#tpl-grid [data-search]')];
+    const count = document.getElementById('tpl-count')!;
+    const empty = document.getElementById('tpl-empty')!;
+    function filter() {
+      const q = search.value.trim().toLowerCase();
+      let shown = 0;
+      for (const c of cards) {
+        const ok = (!q || c.dataset.search!.includes(q)) && (!cat.value || c.dataset.category === cat.value);
+        c.classList.toggle('hidden', !ok); if (ok) shown++;
+      }
+      count.textContent = `${shown} of ${cards.length} templates`;
+      empty.classList.toggle('hidden', shown > 0);
+    }
+    search.addEventListener('input', filter); cat.addEventListener('change', filter); filter();
+  </script>
+</Base>

@@ -1,0 +1,61 @@
+{
+  "id": "coding/api-documentation",
+  "title": "API Documentation Prompt",
+  "slug": "api-documentation",
+  "description": "Write clear API documentation from endpoints you provide \u2014 a reusable coding prompt template with fill-in variables, example and usage guidance.",
+  "category": "coding",
+  "tags": [
+    "coding",
+    "api"
+  ],
+  "primaryKeyword": "api documentation prompt",
+  "secondaryKeywords": [
+    "coding prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "API Documentation Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original api documentation prompt with {api_name} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a technical writer for developer APIs.\n\nTask: Write clear API documentation from endpoints you provide.\n\nInputs:\n- api_name: {api_name}\n- audience: {audience}\n\nProcess:\n1. O\n2. v\n3. e\n4. r\n5. v\n6. i\n7. e\n8. w\n9.  \n10. a\n11. n\n12. d\n13.  \n14. a\n15. u\n16. t\n17. h\n18. ;\n19.  \n20. p\n21. e\n22. r\n23. -\n24. e\n25. n\n26. d\n27. p\n28. o\n29. i\n30. n\n31. t\n32.  \n33. p\n34. a\n35. r\n36. a\n37. m\n38. s\n39. /\n40. e\n41. x\n42. a\n43. m\n44. p\n45. l\n46. e\n47. s\n48. /\n49. e\n50. r\n51. r\n52. o\n53. r\n54. s\n55. ;\n56.  \n57. r\n58. a\n59. t\n60. e\n61.  \n62. l\n63. i\n64. m\n65. i\n66. t\n67. s\n68. ;\n69.  \n70. c\n71. h\n72. a\n73. n\n74. g\n75. e\n76. l\n77. o\n78. g\n79.  \n80. n\n81. o\n82. t\n83. e\n84. s\n85. ;\n86.  \n87. c\n88. o\n89. n\n90. s\n91. i\n92. s\n93. t\n94. e\n95. n\n96. t\n97.  \n98. t\n99. e\n100. r\n101. m\n102. i\n103. n\n104. o\n105. l\n106. o\n107. g\n108. y\n\nOutput format: Structured docs with examples. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "api_name",
+      "description": "API name",
+      "example": "Orders API",
+      "required": true
+    },
+    {
+      "name": "audience",
+      "description": "Reader level",
+      "example": "Frontend developers",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Documenting internal APIs",
+    "Developer portals"
+  ],
+  "intendedAudience": "People working on coding tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "api_name = Orders API, audience = Frontend developers",
+  "exampleOutput": "Illustrative example: a structured response covering o, then v, ending with structured docs with examples. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Structured docs with examples",
+  "limitations": [
+    "Never paste real API keys or secrets.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "ai-website-development",
+    "vibe-coding-project-planning",
+    "code-review"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

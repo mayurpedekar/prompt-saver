@@ -1,0 +1,67 @@
+{
+  "id": "marketing/email-marketing-campaign",
+  "title": "Email Marketing Campaign Prompt",
+  "slug": "email-marketing-campaign",
+  "description": "Write a multi-email campaign sequence \u2014 a reusable marketing prompt template with fill-in variables, example and usage guidance.",
+  "category": "marketing",
+  "tags": [
+    "marketing",
+    "email"
+  ],
+  "primaryKeyword": "email marketing prompts",
+  "secondaryKeywords": [
+    "marketing prompt template",
+    "reusable ai prompt"
+  ],
+  "seoTitle": "Email Marketing Campaign Prompt \u2014 Free Copy-Ready Template",
+  "metaDescription": "Copy this original email marketing campaign prompt with {product} variables, example input/output and step-by-step guidance. Free, no signup.",
+  "prompt": "You are a email copywriter.\n\nTask: Write a multi-email campaign sequence.\n\nInputs:\n- product: {product}\n- audience: {audience}\n- goal: {goal}\n\nProcess:\n1. S\n2. u\n3. b\n4. j\n5. e\n6. c\n7. t\n8.  \n9. l\n10. i\n11. n\n12. e\n13. s\n14. ;\n15.  \n16. o\n17. n\n18. e\n19.  \n20. i\n21. d\n22. e\n23. a\n24.  \n25. p\n26. e\n27. r\n28.  \n29. e\n30. m\n31. a\n32. i\n33. l\n34. ;\n35.  \n36. s\n37. t\n38. o\n39. r\n40. y\n41. /\n42. p\n43. r\n44. o\n45. o\n46. f\n47. /\n48. C\n49. T\n50. A\n51.  \n52. s\n53. t\n54. r\n55. u\n56. c\n57. t\n58. u\n59. r\n60. e\n61. ;\n62.  \n63. s\n64. e\n65. n\n66. d\n67.  \n68. t\n69. i\n70. m\n71. i\n72. n\n73. g\n74. ;\n75.  \n76. c\n77. o\n78. m\n79. p\n80. l\n81. i\n82. a\n83. n\n84. c\n85. e\n86.  \n87. r\n88. e\n89. m\n90. i\n91. n\n92. d\n93. e\n94. r\n95. s\n\nOutput format: Sequence with subjects + body copy. Use clear headings and concise, specific language.\n\nRules: If key information is missing, ask up to 3 clarifying questions first. Do not invent facts, statistics, prices or sources; clearly mark anything that needs verification. Prefer practical, actionable detail over generic advice.",
+  "variables": [
+    {
+      "name": "product",
+      "description": "Product/offer",
+      "example": "Online course",
+      "required": true
+    },
+    {
+      "name": "audience",
+      "description": "List segment",
+      "example": "Free trial users",
+      "required": true
+    },
+    {
+      "name": "goal",
+      "description": "Goal",
+      "example": "Convert to paid",
+      "required": true
+    }
+  ],
+  "useCases": [
+    "Launches",
+    "Onboarding"
+  ],
+  "intendedAudience": "People working on marketing tasks who reuse AI prompts",
+  "instructions": [
+    "Fill in each variable with your details.",
+    "Copy the customized prompt.",
+    "Paste it into your preferred AI assistant.",
+    "Review the output, verify facts, and refine with follow-up questions."
+  ],
+  "exampleInput": "product = Online course, audience = Free trial users, goal = Convert to paid",
+  "exampleOutput": "Illustrative example: a structured response covering s, then u, ending with sequence with subjects + body copy. (Example only \u2014 actual output depends on your AI tool and inputs.)",
+  "expectedOutput": "Sequence with subjects + body copy",
+  "limitations": [
+    "Follow anti-spam law; include unsubscribe.",
+    "AI output can be inaccurate; verify important facts before acting.",
+    "Results vary by AI model and the context you provide."
+  ],
+  "relatedTemplates": [
+    "digital-marketing-strategy",
+    "social-media-content-planning",
+    "customer-persona-research"
+  ],
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "featured": false,
+  "draft": false
+}

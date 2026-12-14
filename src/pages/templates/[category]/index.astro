@@ -1,0 +1,42 @@
+---
+import Base from '../../../layouts/Base.astro';
+import TemplateCard from '../../../components/templates/TemplateCard.astro';
+import { getCollection } from 'astro:content';
+import { CATEGORIES, type CategoryKey } from '../../../lib/templates/categories';
+export function getStaticPaths() {
+  return Object.keys(CATEGORIES).map(category => ({ params: { category } }));
+}
+const category = Astro.params.category as CategoryKey;
+const meta = CATEGORIES[category];
+const all = (await getCollection('templates')).map(e => e.data).filter(t => !t.draft);
+const items = all.filter(t => t.category === category).sort((a, b) => a.title.localeCompare(b.title));
+const others = Object.entries(CATEGORIES).filter(([k]) => k !== category);
+const jsonLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: meta.h1,
+  description: meta.description,
+  mainEntity: { '@type': 'ItemList', numberOfItems: items.length,
+    itemListElement: items.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.title })) } };
+---
+<Base title={meta.title} description={meta.description} jsonLd={jsonLd}>
+  <section class="mx-auto max-w-6xl px-4 py-12">
+    <nav aria-label="Breadcrumb" class="text-sm text-muted">
+      <a href="/" class="hover:text-ink">Home</a> / <a href="/templates/" class="hover:text-ink">Templates</a> / {meta.name}
+    </nav>
+    <h1 class="mt-3 text-3xl font-bold tracking-tight">{meta.h1}</h1>
+    <p class="mt-3 max-w-3xl text-ink-2">{meta.intro}</p>
+    <p class="mt-2 max-w-3xl text-ink-2"><strong>Who it's for:</strong> {meta.audience}</p>
+    <p class="mt-2 text-sm text-muted">{items.length} original templates · free · no signup</p>
+    <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {items.map(t => <TemplateCard t={t} />)}
+    </div>
+    <div class="card mt-12 p-6">
+      <h2 class="text-xl font-bold">Save {meta.name.toLowerCase()} prompts to your library</h2>
+      <p class="mt-2 text-ink-2">Keep the templates you reuse in your private Prompt Saver library —
+        organized by category and tag, copyable in one click, stored only in your browser.</p>
+      <a href="/app/" class="btn btn-primary mt-4">Open Prompt Saver</a>
+    </div>
+    <h2 class="mt-10 text-xl font-bold">Other template categories</h2>
+    <div class="mt-3 flex flex-wrap gap-2">
+      {others.map(([k, c]) => <a href={`/templates/${k}/`} class="chip !px-3 !py-1.5 hover:border-accent">{c.name} prompts</a>)}
+    </div>
+  </section>
+</Base>
