@@ -1,14 +1,18 @@
+export interface PromptVersion { title: string; text: string; description: string; savedAt: number }
 export interface PromptItem {
   id: string; title: string; text: string; description: string;
   category: string; tags: string[]; favorite: boolean;
   createdAt: number; updatedAt: number; lastUsedAt: number; useCount: number;
+  pinned: boolean; deletedAt: number; quickSlot: number; versions: PromptVersion[];
 }
+export const MAX_VERSIONS = 5, TRASH_DAYS = 30;
 export type SortKey = 'lastUsed' | 'updated' | 'created' | 'title';
-export const EXPORT_VERSION = 1;
+export const EXPORT_VERSION = 2;
 export function newPrompt(partial: Partial<PromptItem> = {}): PromptItem {
   const now = Date.now();
   return { id: crypto.randomUUID(), title: '', text: '', description: '', category: 'General',
-    tags: [], favorite: false, createdAt: now, updatedAt: now, lastUsedAt: 0, useCount: 0, ...partial };
+    tags: [], favorite: false, createdAt: now, updatedAt: now, lastUsedAt: 0, useCount: 0,
+    pinned: false, deletedAt: 0, quickSlot: 0, versions: [], ...partial };
 }
 export function searchPrompts(items: PromptItem[], query: string): PromptItem[] {
   const q = query.trim().toLowerCase(); if (!q) return items;
@@ -57,7 +61,12 @@ export function parseImport(json: string): PromptItem[] {
       tags: Array.isArray(p.tags) ? parseTags(p.tags.filter(t=>typeof t==='string').join(',')) : [],
       favorite: p.favorite===true, createdAt:num(p.createdAt), updatedAt:num(p.updatedAt),
       lastUsedAt: typeof p.lastUsedAt==='number' ? p.lastUsedAt : 0,
-      useCount: typeof p.useCount==='number' ? Math.max(0,Math.floor(p.useCount)) : 0 });
+      useCount: typeof p.useCount==='number' ? Math.max(0,Math.floor(p.useCount)) : 0,
+      pinned: p.pinned===true, quickSlot: typeof p.quickSlot==='number' && p.quickSlot>=1 && p.quickSlot<=9 ? Math.floor(p.quickSlot) : 0,
+      versions: Array.isArray(p.versions) ? (p.versions as Array<Record<string,unknown>>)
+        .filter(v=>typeof v?.text==='string').slice(0,MAX_VERSIONS)
+        .map(v=>({title:String(v.title??''),text:String(v.text),description:String(v.description??''),
+          savedAt:typeof v.savedAt==='number'?v.savedAt:Date.now()})) : [] });
   });
 }
 export const SAMPLE_PROMPTS: Array<Partial<PromptItem>> = [
@@ -81,4 +90,41 @@ export function fuzzySearch(items: PromptItem[], query: string): PromptItem[] {
   }).filter(x => x.score >= 0);
   scored.sort((a, b) => a.score - b.score || (b.p.lastUsedAt || b.p.updatedAt) - (a.p.lastUsedAt || a.p.updatedAt));
   return scored.map(x => x.p);
+}
+
+/** Fill defaults for Phase 2/3 records (schema v1) without losing data. */
+export function migrateRecord(raw: Partial<PromptItem>): PromptItem {
+  return newPrompt({ ...raw, pinned: raw.pinned === true,
+    deletedAt: typeof raw.deletedAt === 'number' ? raw.deletedAt : 0,
+    quickSlot: typeof raw.quickSlot === 'number' && raw.quickSlot >= 1 && raw.quickSlot <= 9
+      ? Math.floor(raw.quickSlot) : 0,
+    versions: Array.isArray(raw.versions) ? raw.versions.slice(0, MAX_VERSIONS) : [] });
+}
+/** Assign slot 1-9, clearing any other prompt holding it. Returns changed prompts. */
+export function assignQuickSlot(items: PromptItem[], id: string, slot: number): PromptItem[] {
+  const changed: PromptItem[] = [];
+  for (const p of items) {
+    if (p.id === id && p.quickSlot !== slot) { p.quickSlot = slot; changed.push(p); }
+    else if (p.id !== id && slot > 0 && p.quickSlot === slot) { p.quickSlot = 0; changed.push(p); }
+  }
+  return changed;
+}
+/** Snapshot previous content before a meaningful save; cap at MAX_VERSIONS. */
+export function withVersion(prev: PromptItem, next: PromptItem): PromptItem {
+  if (prev.title === next.title && prev.text === next.text && prev.description === next.description)
+    return next;
+  const versions = [{ title: prev.title, text: prev.text, description: prev.description,
+    savedAt: prev.updatedAt }, ...(prev.versions ?? [])].slice(0, MAX_VERSIONS);
+  return { ...next, versions };
+}
+export function isTrashExpired(p: PromptItem, now = Date.now()): boolean {
+  return p.deletedAt > 0 && now - p.deletedAt > TRASH_DAYS * 86400000;
+}
+export function duplicateKeys(items: PromptItem[]): Set<string> {
+  const seen = new Set<string>(), dup = new Set<string>();
+  for (const p of items) {
+    const k = p.title.trim().toLowerCase() + '\n' + p.text.trim();
+    if (seen.has(k)) dup.add(k); else seen.add(k);
+  }
+  return dup;
 }

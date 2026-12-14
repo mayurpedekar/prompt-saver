@@ -1,0 +1,11 @@
+# Advanced Features (Phase 4, 2026-12-14)
+- Quick access: 9 slots (Alt+1–9 inside the app tab, palette 1–9 with empty search, clickable sidebar buttons). Assign/change/remove in the editor; conflicts reassign with a toast; deleted prompts release slots; enable/disable in Settings. Not system-wide; Ctrl/Cmd+1–9 deliberately avoided (browser tab switching).
+- Command palette: empty query shows quick-access → pinned → recently copied → favorites → recently updated; fuzzy search over title/category/tags/description; Enter copies, Ctrl/Cmd+Enter edits.
+- Variables: `{name}` syntax (must start with a letter/underscore — JSON/code braces like `{"a":1}` or `{123}` are ignored). Multiline values, live preview, reset, copy original template, opt-in remembered values (localStorage, local only).
+- Pinned: distinct from favorites; pinned sort first in every view, 📌 indicator, palette section.
+- Bulk: per-row checkboxes, select-all-visible (explicitly not whole library), move category, add/remove tags (`-tag` removes), favorite, export selected JSON, delete to Trash. Writes use one IndexedDB transaction (`putMany`) — all or nothing.
+- Trash: soft delete, restore, delete forever, empty Trash; auto-purge after 30 days on next app open (no background cleanup while closed). Trash excluded from search/collections/exports.
+- Version history: last 5 saved versions per prompt (meaningful title/text/description changes only), preview, restore (current version snapshotted first), clear history. Included in JSON backup.
+- CSV: Title/Prompt/Description/Category/Tags/Favorite/Created At/Updated At; quoted/multiline/UTF-8/CRLF safe; formula-injection cells prefixed with `'` on export (documented sanitization); header validation, row errors, duplicate detection, import preview (merge-skip-duplicates / keep-all / replace / cancel). JSON remains the lossless format.
+- Backup: format v2 (v1 backups still import); automatic local recovery snapshot before imports, manual snapshot/restore in Settings — same-browser only, not a cloud backup. Delete All also removes snapshot + remembered variable values.
+- Rendering cap: 200 rows at a time with "Show more" for large libraries.

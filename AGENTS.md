@@ -25,6 +25,7 @@ Prompt Saver: a free, privacy-friendly, local-first web app to save, organize, s
 | Tool standards | `docs/TOOL-DEVELOPMENT-STANDARDS.md` |
 | Deployment | `docs/DEPLOYMENT-STANDARDS.md` |
 | Skills registry | `docs/SKILLS-REGISTRY.md` |
+| Advanced features / shortcuts / DB / PWA | `docs/product/ADVANCED-FEATURES.md`, `docs/product/KEYBOARD-SHORTCUTS.md`, `docs/architecture/DATABASE-SCHEMA.md`, `docs/architecture/PWA-ARCHITECTURE.md` |
 | Design system / app UX | `docs/design/DESIGN-SYSTEM.md`, `docs/design/APP-UX.md` (tokens in `src/styles/global.css`; brand in `src/lib/brand.ts`) |
 
 ## Skill activation rules (`.agents/skills/<name>/SKILL.md`, read explicitly, only what the task needs)
