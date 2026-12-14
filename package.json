@@ -9,7 +9,10 @@
     "preview": "astro preview",
     "check": "astro check",
     "test": "node --test tests/*.test.ts",
-    "prebuild": "node scripts/generate-icons.mjs"
+    "prebuild": "node scripts/generate-icons.mjs",
+    "build:public": "node scripts/build-target.mjs public",
+    "build:app": "node scripts/build-target.mjs app",
+    "build:preview": "DEPLOYMENT_ENV=preview PUBLIC_ENABLE_INDEXING=false astro build"
   },
   "dependencies": {
     "astro": "^7.5.1",

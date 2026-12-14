@@ -19,3 +19,5 @@ dist/
 # PWA icons generated at build time from favicon.svg
 public/app/icon-192.png
 public/app/icon-512.png
+dist-public/
+dist-app/

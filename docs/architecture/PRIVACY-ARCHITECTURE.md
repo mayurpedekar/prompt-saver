@@ -1,0 +1,2 @@
+# Privacy Architecture
+IndexedDB (origin+profile scoped): prompts, categories/tags, favorites/pins, quick slots, versions, trash, copy counters, settings. localStorage: theme, shortcuts toggle, opt-in remembered variables. SW cache: app shell only. No accounts, analytics, ads, cookies, or network transmission of prompt content in current build. Public origin never accesses private storage; future ads/analytics only on public origin behind consent (Phase 10).

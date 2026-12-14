@@ -1,0 +1,2 @@
+# Data Retention & Deletion
+Prompts/settings: until user deletes. Trash: 30 days, purged when app next runs (no background guarantee). Version history: last 5 per prompt. Snapshot/remembered values: until replaced, disabled, or Delete All. Delete All removes library, Trash, snapshot, remembered values and settings after double confirmation. Downloaded exports are outside app control and are not deleted. No server-side user data exists to retain.

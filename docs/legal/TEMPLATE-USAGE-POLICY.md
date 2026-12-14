@@ -1,0 +1,2 @@
+# Template Usage Policy (proposed, owner approval pending)
+Users may copy and customize the 40 original templates for personal and commercial work. Wholesale redistribution/republishing of the library as a competing product is not permitted. No attribution required for individual use (proposed). No open-source/CC license assigned. Users own responsibility for AI outputs; no copyright claim over third-party model outputs.

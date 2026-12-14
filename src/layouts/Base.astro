@@ -2,7 +2,7 @@
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
 import { BRAND } from '../lib/brand';
-import { absoluteUrl, VERIFICATION } from '../lib/site';
+import { absoluteUrl, VERIFICATION, INDEXING_ENABLED } from '../lib/site';
 interface Props { title: string; description: string; noindex?: boolean; shell?: boolean; jsonLd?: object }
 const { title, description, noindex = false, shell = true, jsonLd } = Astro.props;
 const canonical = absoluteUrl(Astro.url.pathname);
@@ -14,7 +14,7 @@ const canonical = absoluteUrl(Astro.url.pathname);
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title}</title>
   <meta name="description" content={description} />
-  {noindex && <meta name="robots" content="noindex, nofollow" />}
+  {(noindex || !INDEXING_ENABLED) && <meta name="robots" content="noindex, nofollow" />}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />

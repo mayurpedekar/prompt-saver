@@ -3,6 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import TemplateCard from '../../../components/templates/TemplateCard.astro';
 import { getCollection } from 'astro:content';
 import { CATEGORIES, type CategoryKey } from '../../../lib/templates/categories';
+import { appTemplateUrl } from '../../../lib/site';
 export async function getStaticPaths() {
   const all = (await getCollection('templates')).map(e => e.data).filter(t => !t.draft);
   return all.map(t => ({ params: { category: t.category, slug: t.slug }, props: { t, all } }));
@@ -46,7 +47,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebPage', name: t.t
       <button id="copy-custom" class="btn btn-primary" type="button">Copy customized prompt</button>
       <button id="copy-original" class="btn" type="button">Copy original template</button>
       <button id="reset-vars" class="btn" type="button">Reset values</button>
-      <a class="btn" href={`/app/?template=${encodeURIComponent(t.id)}`}>Save to my library</a>
+      <a class="btn" href={appTemplateUrl(t.id)}>Save to my library</a>
     </div>
     <p id="copy-status" class="mt-2 text-sm text-muted" role="status" aria-live="polite"></p>
     <p class="mt-1 text-xs text-muted">Saving opens your private Prompt Saver workspace with only this
@@ -74,7 +75,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebPage', name: t.t
       <h2 class="text-xl font-bold">Reuse this prompt in one click</h2>
       <p class="mt-2 text-ink-2">Save it to your private Prompt Saver library and copy it anytime with
         keyboard shortcuts — stored only in your browser, no account needed.</p>
-      <a class="btn btn-primary mt-4" href={`/app/?template=${encodeURIComponent(t.id)}`}>Save to my library</a>
+      <a class="btn btn-primary mt-4" href={appTemplateUrl(t.id)}>Save to my library</a>
     </div>
 
     <h2 class="mt-12 text-xl font-bold">Related {cat.name.toLowerCase()} templates</h2>
