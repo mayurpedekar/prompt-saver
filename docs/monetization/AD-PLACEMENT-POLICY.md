@@ -1,0 +1,2 @@
+# Ad Placement Policy
+Eligible: /templates/ hub, categories, template pages, /blog/ hub + articles. Ad-free: home, features, help, about, contact, legal, 404, noindex. Permanently ad-free: private app origin. Never inside prompt containers, beside copy/save controls, between variable inputs, or resembling app actions. Conservative density, no sticky/intrusive formats without owner approval, reserved space only when enabled to limit CLS.

@@ -1,0 +1,20 @@
+---
+// GA4 loader: renders nothing unless every activation safeguard passes.
+// Consent defaults are denied; the tag loads only via consent integration.
+import { ANALYTICS_ACTIVE, GA_ID, CONSENT_DEFAULTS } from '../../lib/monetization/config';
+---
+{ANALYTICS_ACTIVE && (
+  <script is:inline define:vars={{ GA_ID, CONSENT_DEFAULTS }}>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', CONSENT_DEFAULTS);
+    window.__psLoadAnalytics = function () {
+      if (window.__psGaLoaded) return; window.__psGaLoaded = true;
+      const s = document.createElement('script');
+      s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+      document.head.append(s);
+      gtag('js', new Date());
+      gtag('config', GA_ID, { anonymize_ip: true, send_page_view: true });
+    };
+  </script>
+)}

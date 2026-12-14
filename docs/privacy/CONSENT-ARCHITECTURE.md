@@ -1,0 +1,2 @@
+# Consent Architecture
+Basic (fail-closed) implementation: no analytics/ad tags before consent; Consent Mode v2 defaults denied for analytics_storage, ad_storage, ad_user_data, ad_personalization; updates/withdrawal via CMP; provider failure = services stay off. Covers EEA/UK/Switzerland + US state requirements as applicable; US targeting does not remove other-region duties. No universal GDPR/CCPA compliance claimed. Privacy-preferences control renders only when a real CMP is active. App storage independent of ad consent.

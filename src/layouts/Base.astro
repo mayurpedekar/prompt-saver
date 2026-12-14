@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
+import Analytics from '../components/monetization/Analytics.astro';
 import { BRAND } from '../lib/brand';
 import { absoluteUrl, VERIFICATION, INDEXING_ENABLED } from '../lib/site';
 interface Props { title: string; description: string; noindex?: boolean; shell?: boolean; jsonLd?: object }
@@ -28,6 +29,7 @@ const canonical = absoluteUrl(Astro.url.pathname);
   {VERIFICATION.google && <meta name="google-site-verification" content={VERIFICATION.google} />}
   {VERIFICATION.bing && <meta name="msvalidate.01" content={VERIFICATION.bing} />}
   {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+  {shell && <Analytics />}
   <script is:inline>
     const t = localStorage.getItem('ps-theme');
     if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches))

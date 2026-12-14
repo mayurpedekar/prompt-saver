@@ -1,0 +1,2 @@
+# AdSense Implementation (prepared, not active)
+Manual placements preferred over Auto Ads initially. AdSlot renders nothing unless ads active + page eligible + numeric slot ID. Activation requires production + enable flag + valid ca-pub ID + consent + separated origins. Verification (PUBLIC_ENABLE_ADSENSE_VERIFICATION) is separate from serving; prefer non-executing verification (meta/ads.txt) where Google supports it; any script-based verification follows consent + public-origin rules. No account/application created.

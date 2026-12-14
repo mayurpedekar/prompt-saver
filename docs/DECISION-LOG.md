@@ -17,3 +17,4 @@
 - 2026-12-14 Phase 7: blog/help as Markdown content collections; SVG article covers; contact page noindex until a real endpoint is supplied; blog/help keyword separation test-enforced.
 - 2026-12-14 Phase 8: PUBLIC_SITE_URL single switch for absolute URLs; AI search crawlers allowed, training crawlers disallowed; custom sitemap endpoint replaces integration.
 - 2026-12-14 Phase 9: separate public/app origins via build targets from one repo; indexing triple-gated; proposed template policy (copy/customize incl. commercial, no wholesale redistribution) pending owner approval.
+- 2026-12-14 Phase 10: direct gtag over GTM; manual ad placements over Auto Ads; basic fail-closed consent; Google Privacy & messaging recommended CMP; monetization requires separated origins.

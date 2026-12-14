@@ -1,0 +1,2 @@
+# GA4 Implementation (prepared, not active)
+Direct gtag (no GTM). Loads only when: production env + PUBLIC_ENABLE_ANALYTICS=true + https PUBLIC_SITE_URL + valid G- ID + consent management enabled, and only after consent via window.__psLoadAnalytics. Consent Mode defaults denied. Enhanced measurement: disable form interactions + site search (sensitive values), restrict outbound clicks to public CTAs. Never send prompt text, variable values, raw queries, PII, clipboard or file contents. Events: see EVENT-REGISTRY.md. Activation: GA4-ACTIVATION-CHECKLIST.md.

@@ -28,7 +28,7 @@ if (target === 'public') {
   writeFileSync(`${out}/_headers`, `/*\n  Content-Security-Policy: ${CSP_PUBLIC}\n${common.map(h => '  ' + h).join('\n')}\n/contact/*\n  X-Robots-Tag: noindex, nofollow\n`);
 } else {
   // Keep only the workspace, its PWA assets and shared static assets.
-  const keep = new Set(['app', '_astro', 'favicon.svg', '404.html']);
+  const keep = new Set(['app', '_astro', 'favicon.svg', '404.html']); // ads.txt, blog, templates etc. pruned
   for (const entry of readdirSync(out)) if (!keep.has(entry)) rmSync(`${out}/${entry}`, { recursive: true, force: true });
   cpSync(`${out}/app/index.html`, `${out}/index.html`); // app origin root = workspace
   writeFileSync(`${out}/_headers`, `/*\n  Content-Security-Policy: ${CSP_APP}\n${common.map(h => '  ' + h).join('\n')}\n  X-Robots-Tag: noindex, nofollow\n`);
