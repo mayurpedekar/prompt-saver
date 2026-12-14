@@ -31,3 +31,10 @@ test('import rejects invalid files',()=>{
   assert.throws(()=>parseImport('{"prompts":[{"title":"x"}]}'),/missing a title or text/);
   assert.throws(()=>parseImport('{}'),/No prompts array/);
 });
+import { fuzzySearch } from '../src/lib/prompts.ts';
+test('fuzzy search ranks title matches first and matches subsequences', () => {
+  const a = newPrompt({ title: 'SEO brief' }), b = newPrompt({ title: 'Email rewrite', tags: ['seo'] });
+  assert.equal(fuzzySearch([b, a], 'seo')[0].title, 'SEO brief');
+  assert.equal(fuzzySearch([a, b], 'sbrf').length, 1);
+  assert.equal(fuzzySearch([a, b], 'zzzz').length, 0);
+});

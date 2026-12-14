@@ -25,6 +25,7 @@ Prompt Saver: a free, privacy-friendly, local-first web app to save, organize, s
 | Tool standards | `docs/TOOL-DEVELOPMENT-STANDARDS.md` |
 | Deployment | `docs/DEPLOYMENT-STANDARDS.md` |
 | Skills registry | `docs/SKILLS-REGISTRY.md` |
+| Design system / app UX | `docs/design/DESIGN-SYSTEM.md`, `docs/design/APP-UX.md` (tokens in `src/styles/global.css`; brand in `src/lib/brand.ts`) |
 
 ## Skill activation rules (`.agents/skills/<name>/SKILL.md`, read explicitly, only what the task needs)
 - Astro component/page/layout: `create-component`, `astro-best-practices`. Integration/adapter: `add-integration`. Collections: `content-collection`. Docs question: `docs-lookup` + MCP helper.

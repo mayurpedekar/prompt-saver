@@ -10,3 +10,4 @@
 - 2026-12-14 GitHub: create_repository via Muse integration failed 403; repo creation + app selection is a user action. Local commits ready to push; never attach to an existing repo.
 - 2026-12-14 Research recommendations (pending user approval in Phase 2): IndexedDB primary storage; Astro + vanilla TypeScript MVP (Preact escape hatch, no React); homepage public/indexable + `/app/` private noindex workspace; positioning "Save your AI prompts. Copy them anywhere."
 - 2026-12-14 Naming risk: promptsaver.com already operates as a same-name product (10+ products share the name per its own site); domain/trademark decision required.
+- 2026-12-14 Phase 3: semantic design tokens + component classes; editor as split panel (not modal); command palette fuzzy search; settings/storage dialog; provisional bookmark-lines logo (not imitating PromptSaver.com). Screenshots deferred — browser unavailable in environment.

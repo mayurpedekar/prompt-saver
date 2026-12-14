@@ -1,0 +1,8 @@
+---
+interface Props { size?: number }
+const { size = 28 } = Astro.props;
+---
+<span class="inline-flex items-center gap-2 font-bold tracking-tight">
+  <svg width={size} height={size} viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#185cbd"/><path d="M22 16h20v32l-10-7-10 7z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><path d="M28 26h8M28 33h8" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></svg>
+  <span>Prompt&nbsp;Saver</span>
+</span>

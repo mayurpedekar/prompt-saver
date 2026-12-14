@@ -1,71 +1,186 @@
 ---
 import Base from '../layouts/Base.astro';
-const input = 'w-full rounded-lg border border-slate-300 px-3 py-2 dark:border-slate-700 dark:bg-slate-900';
-const btn = 'rounded-lg border border-slate-300 px-3 py-2 text-sm font-medium hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-900';
+import Logo from '../components/Logo.astro';
 ---
-<Base title="My Prompts — Prompt Saver" description="Your private, local prompt library." noindex>
-  <section class="mx-auto max-w-6xl px-4 py-8">
-    <div class="flex flex-wrap items-center gap-3">
-      <h1 class="text-2xl font-extrabold">My prompts</h1>
-      <span id="count" class="text-sm text-slate-500" aria-live="polite"></span>
-      <div class="ml-auto flex flex-wrap gap-2">
-        <button id="theme" class={btn} type="button">Theme</button>
-        <button id="export" class={btn} type="button">Export JSON</button>
-        <label class={`${btn} cursor-pointer`}>Import JSON
+<Base title="My Prompts — Prompt Saver" description="Your private, local prompt library." noindex shell={false}>
+  <div class="mx-auto grid min-h-screen max-w-[1440px] lg:grid-cols-[248px_minmax(0,1fr)]">
+    <aside class="border-b border-line bg-surface lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col lg:border-b-0 lg:border-r" aria-label="Library navigation">
+      <div class="flex items-center gap-2 px-4 py-4">
+        <a href="/" aria-label="Prompt Saver home"><Logo size={26} /></a>
+        <button id="collapse" class="icon-btn ml-auto hidden lg:inline-flex" type="button" aria-label="Collapse sidebar">‹</button>
+      </div>
+      <div class="px-3 pb-2">
+        <button id="new" class="btn btn-primary w-full justify-center" type="button">+ New Prompt <span class="kbd">N</span></button>
+        <button id="palette-open" class="btn mt-2 w-full justify-between" type="button">
+          <span>Quick search</span><span><span class="kbd" data-mod>Ctrl</span> <span class="kbd">K</span></span>
+        </button>
+      </div>
+      <nav class="flex gap-1 overflow-x-auto px-3 py-2 lg:block lg:overflow-visible" aria-label="Collections">
+        <button class="nav-item shrink-0" data-view="all" type="button">All Prompts <span id="count-all" class="ml-auto text-xs text-muted"></span></button>
+        <button class="nav-item shrink-0" data-view="favorites" type="button">★ Favorites <span id="count-fav" class="ml-auto text-xs text-muted"></span></button>
+        <button class="nav-item shrink-0" data-view="recent" type="button">Recently Used</button>
+      </nav>
+      <div class="hidden px-3 lg:block">
+        <div class="flex items-center px-2 pb-1 pt-3">
+          <h2 class="text-xs font-semibold uppercase tracking-wide text-muted">Categories</h2>
+          <button id="cat-add" class="icon-btn ml-auto !h-7 !w-7" type="button" aria-label="Add category">+</button>
+        </div>
+        <div id="categories"></div>
+      </div>
+      <div class="mt-auto hidden space-y-1 px-3 pb-4 lg:block">
+        <button id="export" class="nav-item" type="button">Export backup</button>
+        <label class="nav-item cursor-pointer">Import backup
           <input id="import" type="file" accept="application/json,.json" class="sr-only" /></label>
-        <button id="new" class="rounded-lg bg-brand-600 px-4 py-2 text-sm font-semibold text-white hover:bg-brand-700" type="button">+ New prompt (N)</button>
+        <button id="shortcuts-open" class="nav-item" type="button">Keyboard shortcuts <span class="kbd ml-auto">?</span></button>
+        <button id="settings-open" class="nav-item" type="button">Settings &amp; storage</button>
+        <button id="theme" class="nav-item" type="button">Toggle theme</button>
       </div>
-    </div>
-    <p class="mt-3 rounded-xl bg-amber-50 p-3 text-sm text-amber-900 dark:bg-amber-950 dark:text-amber-100">
-      Prompts are stored only in this browser. Clearing browser data can delete them — export a backup regularly.
-    </p>
-    <div class="mt-5 flex flex-wrap gap-3">
-      <input id="search" type="search" placeholder="Search prompts…  (Ctrl/Cmd+K)" aria-label="Search prompts" class={`${input} min-w-56 flex-1`} />
-      <select id="category" aria-label="Filter by category" class={input + ' w-auto'}><option value="">All categories</option></select>
-      <select id="sort" aria-label="Sort prompts" class={input + ' w-auto'}>
-        <option value="lastUsed">Recently used</option><option value="updated">Recently updated</option>
-        <option value="created">Newest</option><option value="title">Name A–Z</option>
-      </select>
-      <label class="flex items-center gap-2 text-sm"><input id="favonly" type="checkbox" /> Favorites only</label>
-    </div>
-    <div id="empty" class="mt-10 hidden rounded-2xl border border-dashed border-slate-300 p-10 text-center dark:border-slate-700">
-      <p class="font-semibold">No prompts yet</p>
-      <p class="mt-1 text-sm text-slate-500">Create your first prompt, or start with editable samples.</p>
-      <button id="samples" class="mt-4 rounded-lg bg-brand-600 px-4 py-2 text-sm font-semibold text-white" type="button">Add sample prompts</button>
-    </div>
-    <ul id="list" class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></ul>
-  </section>
+    </aside>
 
-  <dialog id="editor" class="w-[min(92vw,560px)] rounded-2xl p-0 dark:bg-slate-950 dark:text-slate-100" aria-labelledby="editor-title">
-    <form id="editor-form" class="space-y-3 p-6" method="dialog">
-      <h2 id="editor-title" class="text-lg font-bold">Prompt</h2>
-      <label class="block text-sm font-medium">Title<input id="f-title" required maxlength="300" class={input} /></label>
-      <label class="block text-sm font-medium">Prompt text
-        <textarea id="f-text" required rows="7" class={input} placeholder="Use {variables} for fill-in parts"></textarea></label>
-      <p id="f-count" class="text-xs text-slate-500"></p>
-      <label class="block text-sm font-medium">Description (optional)<input id="f-desc" maxlength="1000" class={input} /></label>
-      <div class="grid grid-cols-2 gap-3">
-        <label class="block text-sm font-medium">Category<input id="f-category" maxlength="80" class={input} /></label>
-        <label class="block text-sm font-medium">Tags (comma separated)<input id="f-tags" class={input} /></label>
+    <section class="min-w-0 px-4 py-6 sm:px-6" aria-label="Prompt library">
+      <div class="flex flex-wrap items-center gap-3">
+        <h1 id="heading" class="text-xl font-bold tracking-tight">All Prompts</h1>
+        <span id="count" class="text-sm text-muted" aria-live="polite"></span>
+        <div class="ml-auto flex gap-2 lg:hidden">
+          <button id="settings-open-m" class="btn btn-sm" type="button">Settings</button>
+          <button id="theme-m" class="btn btn-sm" type="button">Theme</button>
+        </div>
       </div>
-      <label class="flex items-center gap-2 text-sm"><input id="f-fav" type="checkbox" /> Favorite</label>
-      <div class="flex justify-end gap-2 pt-2">
-        <button id="editor-cancel" class={btn} type="button">Cancel (Esc)</button>
-        <button class="rounded-lg bg-brand-600 px-4 py-2 text-sm font-semibold text-white" type="submit">Save (Ctrl/Cmd+Enter)</button>
+      <div class="mt-4 flex flex-wrap gap-2">
+        <div class="relative min-w-52 flex-1">
+          <input id="search" type="search" placeholder="Search title, content, tags…" aria-label="Search prompts" class="input pr-16" />
+          <span class="absolute right-3 top-1/2 -translate-y-1/2"><span class="kbd">/</span></span>
+        </div>
+        <select id="sort" aria-label="Sort prompts" class="input w-auto">
+          <option value="lastUsed">Recently used</option><option value="updated">Recently updated</option>
+          <option value="created">Newest</option><option value="title">Name A–Z</option>
+        </select>
+        <button id="clear-filters" class="btn hidden" type="button">Clear filters</button>
       </div>
-    </form>
+      <div id="active-filters" class="mt-3 flex flex-wrap gap-2" aria-live="polite"></div>
+
+      <div class="mt-5 grid items-start gap-5 xl:grid-cols-[minmax(0,1fr)_400px]">
+        <div>
+          <div id="empty" class="card hidden border-dashed p-10 text-center">
+            <p class="font-semibold">No prompts yet</p>
+            <p class="mt-1 text-sm text-muted">Create your first prompt, or start with editable samples.</p>
+            <button id="samples" class="btn btn-primary mt-4" type="button">Add sample prompts</button>
+          </div>
+          <div id="noresults" class="card hidden border-dashed p-10 text-center">
+            <p class="font-semibold">No matching prompts</p>
+            <p class="mt-1 text-sm text-muted">Try a different search or clear the filters.</p>
+          </div>
+          <ul id="list" class="space-y-3" role="listbox" aria-label="Prompts"></ul>
+        </div>
+
+        <aside id="editor-panel" class="card sticky top-6 hidden p-5" aria-label="Prompt editor">
+          <form id="editor-form" class="space-y-3">
+            <div class="flex items-center gap-2">
+              <h2 id="editor-title" class="font-bold">Prompt</h2>
+              <span id="dirty" class="chip hidden">Unsaved changes</span>
+              <button id="editor-close" class="icon-btn ml-auto" type="button" aria-label="Close editor">×</button>
+            </div>
+            <label class="block text-sm font-medium">Title
+              <input id="f-title" required maxlength="300" class="input mt-1" /></label>
+            <label class="block text-sm font-medium">Prompt text
+              <textarea id="f-text" required rows="9" class="input mt-1" placeholder="Use {variables} for fill-in parts"></textarea></label>
+            <p id="f-count" class="text-xs text-muted"></p>
+            <p id="f-vars" class="flex flex-wrap gap-1"></p>
+            <label class="block text-sm font-medium">Description (optional)
+              <input id="f-desc" maxlength="1000" class="input mt-1" /></label>
+            <div class="grid grid-cols-2 gap-3">
+              <label class="block text-sm font-medium">Category
+                <input id="f-category" maxlength="80" list="cat-list" class="input mt-1" />
+                <datalist id="cat-list"></datalist></label>
+              <label class="block text-sm font-medium">Tags (comma separated)
+                <input id="f-tags" class="input mt-1" /></label>
+            </div>
+            <label class="flex items-center gap-2 text-sm"><input id="f-fav" type="checkbox" /> Favorite</label>
+            <p id="f-error" class="hidden text-sm font-medium text-error" role="alert"></p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <button class="btn btn-primary" type="submit">Save <span class="kbd" data-mod>Ctrl</span><span class="kbd">↵</span></button>
+              <button id="editor-copy" class="btn" type="button">Copy</button>
+              <button id="editor-duplicate" class="btn" type="button">Duplicate</button>
+              <button id="editor-delete" class="btn btn-danger ml-auto" type="button">Delete</button>
+            </div>
+          </form>
+        </aside>
+      </div>
+      <p class="mt-8 text-xs text-muted">Stored only in this browser — clearing browser data can delete prompts. Export a backup regularly.</p>
+    </section>
+  </div>
+
+  <dialog id="palette" class="w-[min(92vw,560px)]" aria-label="Command palette">
+    <div class="p-3">
+      <input id="palette-input" type="search" placeholder="Search prompts to copy…" aria-label="Search prompts to copy"
+        class="input" autocomplete="off" />
+      <ul id="palette-list" class="mt-2 max-h-80 overflow-y-auto" role="listbox" aria-label="Matching prompts"></ul>
+      <p class="px-2 pb-1 pt-2 text-xs text-muted"><span class="kbd">↑</span><span class="kbd">↓</span> navigate · <span class="kbd">Enter</span> copy · <span class="kbd">Esc</span> close</p>
+    </div>
   </dialog>
 
-  <dialog id="vars" class="w-[min(92vw,480px)] rounded-2xl p-0 dark:bg-slate-950 dark:text-slate-100" aria-labelledby="vars-title">
+  <dialog id="vars" class="w-[min(92vw,480px)]" aria-labelledby="vars-title">
     <form id="vars-form" class="space-y-3 p-6" method="dialog">
       <h2 id="vars-title" class="text-lg font-bold">Fill in variables</h2>
       <div id="vars-fields" class="space-y-3"></div>
       <div class="flex justify-end gap-2 pt-2">
-        <button id="vars-cancel" class={btn} type="button">Cancel</button>
-        <button class="rounded-lg bg-brand-600 px-4 py-2 text-sm font-semibold text-white" type="submit">Copy prompt</button>
+        <button id="vars-cancel" class="btn" type="button">Cancel</button>
+        <button class="btn btn-primary" type="submit">Copy prompt</button>
       </div>
     </form>
   </dialog>
-  <p id="toast" class="pointer-events-none fixed bottom-5 left-1/2 -translate-x-1/2 rounded-full bg-slate-900 px-4 py-2 text-sm text-white opacity-0 transition dark:bg-white dark:text-slate-900" role="status" aria-live="polite"></p>
+
+  <dialog id="settings" class="w-[min(92vw,520px)]" aria-labelledby="settings-title">
+    <div class="space-y-4 p-6">
+      <div class="flex items-center"><h2 id="settings-title" class="text-lg font-bold">Settings &amp; storage</h2>
+        <button id="settings-close" class="icon-btn ml-auto" type="button" aria-label="Close settings">×</button></div>
+      <div>
+        <h3 class="text-sm font-semibold">Theme</h3>
+        <div class="mt-2 flex gap-2" role="group" aria-label="Theme preference">
+          <button class="btn btn-sm" data-theme="light" type="button">Light</button>
+          <button class="btn btn-sm" data-theme="dark" type="button">Dark</button>
+          <button class="btn btn-sm" data-theme="system" type="button">System</button>
+        </div>
+      </div>
+      <div class="text-sm text-ink-2">
+        <h3 class="font-semibold text-ink">Storage</h3>
+        <p id="storage-info" class="mt-1">Checking storage…</p>
+        <p class="mt-2">Prompts are stored in this browser only and are not synchronized between
+        devices. Clearing browser data or private browsing may remove them. IndexedDB is not
+        encrypted by default — keep exported backups somewhere secure.</p>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <button id="export2" class="btn" type="button">Export backup</button>
+        <label class="btn cursor-pointer">Import backup
+          <input id="import2" type="file" accept="application/json,.json" class="sr-only" /></label>
+        <button id="persist" class="btn" type="button">Request persistent storage</button>
+      </div>
+      <div class="border-t border-line pt-4">
+        <h3 class="text-sm font-semibold text-error">Delete all data</h3>
+        <p class="mt-1 text-sm text-ink-2">Permanently delete every saved prompt from this browser.</p>
+        <button id="delete-all" class="btn btn-danger mt-2" type="button">Delete all prompts</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="shortcuts" class="w-[min(92vw,460px)]" aria-labelledby="shortcuts-title">
+    <div class="p-6">
+      <div class="flex items-center"><h2 id="shortcuts-title" class="text-lg font-bold">Keyboard shortcuts</h2>
+        <button id="shortcuts-close" class="icon-btn ml-auto" type="button" aria-label="Close shortcuts">×</button></div>
+      <dl class="mt-4 space-y-2.5 text-sm">
+        <div class="flex justify-between"><dt>Quick search / command palette</dt><dd><span class="kbd" data-mod>Ctrl</span> <span class="kbd">K</span></dd></div>
+        <div class="flex justify-between"><dt>Focus search</dt><dd><span class="kbd">/</span></dd></div>
+        <div class="flex justify-between"><dt>New prompt</dt><dd><span class="kbd">N</span></dd></div>
+        <div class="flex justify-between"><dt>Navigate prompts</dt><dd><span class="kbd">↑</span> <span class="kbd">↓</span> or <span class="kbd">J</span> <span class="kbd">K</span></dd></div>
+        <div class="flex justify-between"><dt>Copy selected prompt</dt><dd><span class="kbd">Enter</span> or <span class="kbd">C</span></dd></div>
+        <div class="flex justify-between"><dt>Save prompt</dt><dd><span class="kbd" data-mod>Ctrl</span> <span class="kbd">Enter</span></dd></div>
+        <div class="flex justify-between"><dt>Close dialog / editor</dt><dd><span class="kbd">Esc</span></dd></div>
+        <div class="flex justify-between"><dt>This reference</dt><dd><span class="kbd">?</span></dd></div>
+      </dl>
+      <p class="mt-4 text-xs text-muted">Shortcuts work while Prompt Saver is open. They do not paste into other websites or apps.</p>
+    </div>
+  </dialog>
+
+  <p id="toast" class="pointer-events-none fixed bottom-5 left-1/2 z-50 -translate-x-1/2 rounded-full bg-ink px-4 py-2 text-sm font-medium text-bg opacity-0 shadow-lg transition" role="status" aria-live="polite"></p>
   <script>import '../scripts/app.ts';</script>
 </Base>

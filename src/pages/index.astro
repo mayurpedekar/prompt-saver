@@ -1,43 +1,121 @@
 ---
 import Base from '../layouts/Base.astro';
-const features = [
-  ['No signup, ever', 'Open the app and start saving. No account, no email, no subscription.'],
-  ['Private by design', 'Prompts are stored locally in your browser (IndexedDB). They are never sent to our servers, analytics or advertisers.'],
-  ['Copy in one click', 'Search, press Enter or click Copy, and paste into ChatGPT, Claude, Gemini, Copilot or any AI tool.'],
-  ['Organized your way', 'Categories, tags, favorites and recently-used sorting keep a growing library findable.'],
-  ['Reusable templates', 'Add {variables} like {topic} and fill them in at copy time.'],
-  ['Your backup, your control', 'Export and import your whole library as JSON anytime.'],
+const benefits = [
+  ['One organized library', 'Every reusable prompt in one place — categories, tags and favorites instead of scattered notes and chat history.'],
+  ['Find it in seconds', 'Full-text search across titles, content and tags, plus a Ctrl/Cmd+K command palette.'],
+  ['Copy in one click', 'Paste straight into ChatGPT, Claude, Gemini, Perplexity, Copilot or any AI tool.'],
+  ['Reusable variables', 'Write {topic} once and fill it in each time you copy.'],
+  ['Private, local storage', 'Prompts live in your browser (IndexedDB), not on a server. No account, no tracking of prompt content.'],
+  ['Backup & restore', 'Export your whole library as JSON and import it on another browser or device.'],
+];
+const audiences = ['Developers', 'AI power users', 'SEO professionals', 'Content creators', 'Digital marketers', 'Freelancers', 'Researchers'];
+const faqs = [
+  ['Is Prompt Saver free?', 'Yes. The core prompt manager is free to use, with no subscription required.'],
+  ['Do I need an account?', 'No. There is no signup or login. Open the app and start saving prompts.'],
+  ['Where are my prompts stored?', 'Locally in your current browser using IndexedDB. They are not uploaded to a server and are not synchronized between devices automatically.'],
+  ['Which AI platforms does it work with?', 'Any of them. Prompt Saver copies text to your clipboard; paste it into ChatGPT, Claude, Gemini, Perplexity, Copilot or any other tool.'],
+  ['How do keyboard shortcuts work?', 'Inside Prompt Saver: Ctrl/Cmd+K opens quick search, N creates a prompt, Enter copies the selected prompt, Ctrl/Cmd+Enter saves. Shortcuts work while the app is open — it does not paste into other websites.'],
+  ['How do I back up my prompts?', 'Use Export JSON in the app to download a backup file, and Import JSON to restore it. Keep backups somewhere secure.'],
+  ['What happens if I clear browser data?', 'Locally stored prompts may be deleted. Export a backup regularly so you can restore your library.'],
+  ['Can I use it on my phone?', 'Yes. The app is responsive and every essential workflow works with touch; shortcuts are an enhancement, not a requirement.'],
+];
+const sample = [
+  ['SEO article brief', 'SEO', 'Write an outline for {keyword} targeting {audience}…', true],
+  ['Code review checklist', 'Coding', 'Review this {language} code for bugs and security…', false],
+  ['Rewrite professionally', 'Writing', 'Rewrite the following text in a clear, professional tone…', false],
 ];
 ---
 <Base title="Prompt Saver — Free AI Prompt Manager, No Signup"
   description="Save, organize, search and quickly copy your AI prompts. Free, private, local-first prompt manager for ChatGPT, Claude, Gemini and more. No account required.">
-  <section class="mx-auto max-w-6xl px-4 py-16 text-center">
-    <h1 class="text-4xl font-extrabold tracking-tight sm:text-5xl">Save your AI prompts.<br />Copy them anywhere.</h1>
-    <p class="mx-auto mt-5 max-w-2xl text-lg text-slate-600 dark:text-slate-300">
-      A free, privacy-friendly prompt manager that lives in your browser. Build one personal
-      prompt library for ChatGPT, Claude, Gemini, Perplexity, Copilot and every other AI tool —
-      no signup, no cloud account, no subscription.
+  <section class="mx-auto max-w-6xl px-4 pb-14 pt-16 text-center sm:pt-20">
+    <p class="chip">Free · No signup · Browser-local storage</p>
+    <h1 class="mx-auto mt-5 max-w-3xl text-4xl font-extrabold tracking-tight sm:text-5xl">
+      Save your AI prompts.<br />Copy them anywhere.
+    </h1>
+    <p class="mx-auto mt-5 max-w-2xl text-lg text-ink-2">
+      Organize a personal prompt library for every AI platform, find the right prompt in
+      seconds, and copy it with one click or a keyboard shortcut.
     </p>
     <div class="mt-8 flex flex-wrap justify-center gap-3">
-      <a href="/app/" class="rounded-xl bg-brand-600 px-6 py-3 font-semibold text-white hover:bg-brand-700">Start saving prompts — free</a>
-      <a href="/features/" class="rounded-xl border border-slate-300 px-6 py-3 font-semibold hover:bg-slate-50 dark:border-slate-700 dark:hover:bg-slate-900">See features</a>
+      <a href="/app/" class="btn btn-primary px-6 py-3 text-base">Open Prompt Saver</a>
+      <a href="#how" class="btn px-6 py-3 text-base">How it works</a>
     </div>
-    <p class="mt-4 text-sm text-slate-500">Works offline after first load · Keyboard friendly (Ctrl/Cmd+K) · Export anytime</p>
   </section>
-  <section class="mx-auto grid max-w-6xl gap-4 px-4 pb-16 sm:grid-cols-2 lg:grid-cols-3" aria-label="Features">
-    {features.map(([h, p]) => (
-      <article class="rounded-2xl border border-slate-200 p-5 dark:border-slate-800">
-        <h2 class="font-bold">{h}</h2><p class="mt-2 text-sm text-slate-600 dark:text-slate-300">{p}</p>
-      </article>
-    ))}
+
+  <section class="mx-auto max-w-5xl px-4 pb-16" aria-label="Product preview">
+    <div class="card overflow-hidden shadow-sm">
+      <div class="flex items-center gap-2 border-b border-line bg-surface-2 px-4 py-2.5">
+        <span class="h-2.5 w-2.5 rounded-full bg-line"></span><span class="h-2.5 w-2.5 rounded-full bg-line"></span><span class="h-2.5 w-2.5 rounded-full bg-line"></span>
+        <span class="ml-2 text-xs text-muted">Prompt Saver — My prompts</span>
+        <span class="kbd ml-auto">Ctrl K</span>
+      </div>
+      <div class="grid sm:grid-cols-[180px_1fr]">
+        <div class="hidden border-r border-line p-3 sm:block" aria-hidden="true">
+          <p class="nav-item" aria-current="true">All Prompts <span class="ml-auto text-xs text-muted">24</span></p>
+          <p class="nav-item">★ Favorites <span class="ml-auto text-xs text-muted">6</span></p>
+          <p class="nav-item">Recently Used</p>
+          <p class="px-2 pb-1 pt-4 text-xs font-semibold uppercase tracking-wide text-muted">Categories</p>
+          <p class="nav-item">SEO</p><p class="nav-item">Coding</p><p class="nav-item">Writing</p>
+        </div>
+        <div class="space-y-3 p-4">
+          {sample.map(([t, c, x, fav]) => (
+            <article class="prompt-row" aria-hidden="true">
+              <div class="flex items-center gap-2"><h2 class="font-semibold">{t}</h2>
+                {fav && <span class="text-amber-500" aria-hidden="true">★</span>}
+                <span class="btn btn-primary btn-sm ml-auto">Copy</span></div>
+              <p class="clamp-2 mt-1 text-sm text-ink-2">{x}</p>
+              <p class="mt-2"><span class="chip">{c}</span></p>
+            </article>
+          ))}
+          <p class="text-xs text-muted">Preview with sample prompts — your library stays private in your browser.</p>
+        </div>
+      </div>
+    </div>
   </section>
-  <section class="mx-auto max-w-3xl px-4 pb-20">
-    <h2 class="text-2xl font-bold">How it works</h2>
-    <ol class="mt-4 list-decimal space-y-2 pl-6 text-slate-700 dark:text-slate-200">
-      <li>Save a prompt with a title, category and tags.</li>
-      <li>Search your library or press Ctrl/Cmd+K.</li>
-      <li>Click Copy (fill in any {`{variables}`} first), then paste into your AI tool.</li>
+
+  <section class="mx-auto max-w-6xl px-4 pb-16" aria-label="Core benefits">
+    <h2 class="text-2xl font-bold tracking-tight">Built for people who reuse prompts daily</h2>
+    <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {benefits.map(([h, p]) => (
+        <article class="card p-5"><h3 class="font-semibold">{h}</h3>
+          <p class="mt-2 text-sm text-ink-2">{p}</p></article>
+      ))}
+    </div>
+    <p class="mt-6 flex flex-wrap gap-2" aria-label="Who it is for">
+      {audiences.map(a => <span class="chip">{a}</span>)}
+    </p>
+  </section>
+
+  <section id="how" class="mx-auto max-w-6xl scroll-mt-20 px-4 pb-16">
+    <h2 class="text-2xl font-bold tracking-tight">How it works</h2>
+    <ol class="mt-6 grid gap-4 sm:grid-cols-3">
+      {[['1. Save your prompt', 'Add a title, category and tags. Use {variables} for parts that change.'],
+        ['2. Organize your library', 'Favorites, categories and search keep hundreds of prompts findable.'],
+        ['3. Find and copy', 'Press Ctrl/Cmd+K, pick the prompt, copy, and paste into your AI tool.']]
+        .map(([h, p]) => <li class="card p-5"><h3 class="font-semibold">{h}</h3><p class="mt-2 text-sm text-ink-2">{p}</p></li>)}
     </ol>
-    <p class="mt-4 text-sm text-slate-500">Because prompts are stored only in this browser, clearing browser data can delete them. Export a JSON backup regularly — it takes one click.</p>
+    <div class="card mt-6 p-5">
+      <h3 class="font-semibold">Private by architecture</h3>
+      <p class="mt-2 text-sm text-ink-2">Your prompts are stored only in this browser and are never sent to our
+      servers, analytics or advertisers. That also means clearing browser data can remove them — export a
+      JSON backup regularly. <a href="/privacy-policy/" class="font-medium text-accent underline">Read the privacy policy</a>.</p>
+    </div>
+  </section>
+
+  <section id="faq" class="mx-auto max-w-3xl scroll-mt-20 px-4 pb-16">
+    <h2 class="text-2xl font-bold tracking-tight">Frequently asked questions</h2>
+    <div class="mt-6 divide-y divide-line border-y border-line">
+      {faqs.map(([q, a]) => (
+        <details class="group py-4">
+          <summary class="cursor-pointer font-semibold marker:text-muted">{q}</summary>
+          <p class="mt-2 text-sm text-ink-2">{a}</p>
+        </details>
+      ))}
+    </div>
+    <div class="mt-12 text-center">
+      <h2 class="text-2xl font-bold tracking-tight">Start your prompt library</h2>
+      <p class="mt-2 text-ink-2">Free, no account, ready in seconds.</p>
+      <a href="/app/" class="btn btn-primary mt-5 px-6 py-3 text-base">Open Prompt Saver</a>
+    </div>
   </section>
 </Base>

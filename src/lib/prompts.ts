@@ -68,3 +68,17 @@ export const SAMPLE_PROMPTS: Array<Partial<PromptItem>> = [
   { title:'Code review checklist', category:'Coding', tags:['review','debug'],
     text:'Review this {language} code for bugs, security issues and readability. List findings by severity with a suggested fix for each:\n\n{code}' },
 ];
+/** Subsequence fuzzy match for the command palette; title matches rank first. */
+export function fuzzySearch(items: PromptItem[], query: string): PromptItem[] {
+  const q = query.trim().toLowerCase(); if (!q) return items;
+  const subseq = (hay: string) => { let i = 0;
+    for (const ch of hay) if (ch === q[i]) i++; return i === q.length; };
+  const scored = items.map(p => {
+    const title = p.title.toLowerCase();
+    const hay = [p.title, p.category, ...p.tags, p.description].join(' ').toLowerCase();
+    const score = title.includes(q) ? 0 : hay.includes(q) ? 1 : subseq(title) ? 2 : subseq(hay) ? 3 : -1;
+    return { p, score };
+  }).filter(x => x.score >= 0);
+  scored.sort((a, b) => a.score - b.score || (b.p.lastUsedAt || b.p.updatedAt) - (a.p.lastUsedAt || a.p.updatedAt));
+  return scored.map(x => x.p);
+}
