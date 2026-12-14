@@ -11,10 +11,11 @@
 - Phase 8 (2026-12-14): technical SEO infrastructure — custom sitemap (81 URLs), generated robots.txt with AI crawler policy, llms.txt, RSS, canonical/OG/Twitter via PUBLIC_SITE_URL switch (no fake domain), verification-token env readiness. Tests 29/29. Browser verification pending.
 - Phase 9 (2026-12-14): origin isolation build targets (build:public dist-public no app; build:app dist-app workspace only), explicit indexing controls (production env + enable flag + https), robots/noindex consistency, per-target CSP/security headers, threat model, privacy/terms updates, template usage policy proposal. Tests 33/33. npm audit blocked by registry; browser verification pending; remote public/robots.txt still needs owner deletion.
 - Phase 10 (2026-12-14): GA4/AdSense/consent infrastructure prepared, all disabled/fail-closed; event registry with parameter allowlist; ad eligibility + placement policy; ads.txt endpoint; CMP recommendation (Google Privacy & messaging). Tests 38/38; zero tracking strings in either build. npm audit still registry-blocked.
+- Phase 11 (2026-12-14): performance baselines measured, static a11y/security regression checks passed, Playwright suite + macOS testing guide delivered. Browser still unavailable in VM (platform policy) — zero browser tests executed or claimed. P1: remote public/robots.txt blocks clean-checkout build.
 ## Blocked / pending user action
 - GitHub sync RESOLVED 2026-12-14: after user granted App write permission, all project files pushed to mayurpedekar/prompt-saver main as snapshot commit 03704a1 (provider initial commit 2e6ba3c). Local history 88e9084/88294c6/3b660c6/b746994 preserved locally; GitHub SHAs differ due to snapshot push. Remote files verified via API.
 - Naming/domain decision: promptsaver.com is an existing same-name product; RDAP 2026-12-14 showed PromptSaver.app/.io/.net, MyPromptSaver.com, FreePromptSaver.com with no record (availability/pricing unverified). Trademark check required before branding/purchase. No domain purchased, no canonical set.
 - Keyword metrics: volume/KD/CPC unavailable for all 125 keywords (no database pull this phase); Semrush/Ahrefs pull recommended before final page prioritisation.
 - Tailwind docs snapshot: initialise only after user accepts upstream licence.
 ## Next
-- Phase 11 only on user instruction. Nothing deployed, no DNS/AdSense/analytics installed, domain/trademark decision still pending.
+- Phase 12 only on user instruction. Nothing deployed, no DNS/AdSense/analytics installed, domain/trademark decision still pending.

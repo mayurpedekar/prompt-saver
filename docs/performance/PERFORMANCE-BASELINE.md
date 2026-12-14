@@ -1,0 +1,2 @@
+# Performance Baseline (measured 2026-12-14, static output)
+Build ~2-6s. CSS 28KB (6KB gzip). App JS 33KB (11KB gzip), lazy catalog 54KB (11KB gzip, save-flow only). HTML gzip: home 4KB, template 4KB, blog hub 5KB, templates hub 6KB, app 4KB. No web fonts, no remote images, SVG covers inline. Search+fuzzy+sort (Node synthetic): 10→0.4ms, 100→0.6ms, 1k→7ms, 5k→95ms — JS benchmark only, not browser INP. Lighthouse/CWV not measured (no browser); targets in Phase 11 brief remain targets.

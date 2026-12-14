@@ -1,0 +1,2 @@
+# Browser Regression Report
+Environment assessment 2026-12-14: /opt/meta-chromium/chrome fails with "Hatch WebGL domain policy is required"; no Playwright browsers installed; download previously timed out and was not retried per instructions. Executed browser tests: NONE. Suite provided at tests/browser/regression.spec.ts with run instructions; see LOCAL-MACOS-TESTING.md. Responsive viewports, screenshots, Lighthouse, PWA install/offline, real origin-isolation and CSP enforcement remain UNEXECUTED.
