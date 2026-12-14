@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+// No confirmed contact endpoint yet: page is noindex until real contact
+// information is configured. Do not add a fake form or invented email.
+const CONTACT_EMAIL = '';
+---
+<Base title="Contact — Prompt Saver" noindex
+  description="Contact information for product feedback, bug reports and content corrections.">
+  <section class="mx-auto max-w-3xl px-4 py-12">
+    <h1 class="text-3xl font-bold tracking-tight">Contact</h1>
+    {CONTACT_EMAIL ? (
+      <p class="mt-4 text-ink-2">Email us at <a class="text-accent hover:underline" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+        for product feedback, bug reports, feature suggestions, content corrections or privacy questions.</p>
+    ) : (
+      <div class="card mt-6 p-6">
+        <p class="text-ink-2">A public contact address is being set up and will appear here once confirmed.
+          In the meantime, the <a class="text-accent hover:underline" href="/help/">help center</a> covers
+          most product questions, and the <a class="text-accent hover:underline" href="/privacy-policy/">privacy policy</a>
+          explains how your data is handled.</p>
+      </div>
+    )}
+  </section>
+</Base>

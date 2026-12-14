@@ -1,0 +1,25 @@
+---
+interface Props { a: any; minutes: number }
+const { a, minutes } = Astro.props;
+const hues: Record<string, string> = { fundamentals: '#185cbd', platforms: '#0e7490',
+  productivity: '#b45309', privacy: '#15803d', advanced: '#7c3aed' };
+const color = hues[a.category] ?? '#185cbd';
+---
+<article class="card overflow-hidden" data-search={`${a.title} ${a.excerpt} ${a.category}`.toLowerCase()} data-category={a.category}>
+  <svg viewBox="0 0 640 360" class="block aspect-video w-full" role="img" aria-label={`Illustration for ${a.title}`}>
+    <rect width="640" height="360" fill={color} opacity="0.12" />
+    <rect x="70" y="60" width="500" height="240" rx="18" fill="white" opacity="0.85" />
+    <rect x="105" y="100" width="300" height="22" rx="6" fill={color} />
+    <rect x="105" y="145" width="430" height="14" rx="6" fill={color} opacity="0.45" />
+    <rect x="105" y="175" width="380" height="14" rx="6" fill={color} opacity="0.3" />
+    <rect x="105" y="225" width="150" height="38" rx="9" fill={color} />
+    <text x="130" y="250" font-family="sans-serif" font-size="19" fill="white">Copy prompt</text>
+  </svg>
+  <div class="p-5">
+    <p class="text-xs font-semibold uppercase tracking-wide text-muted">{a.category} · {minutes} min read</p>
+    <h3 class="mt-1 font-bold"><a class="hover:underline" href={`/blog/${a.slug}/`}>{a.title}</a></h3>
+    <p class="mt-1 text-sm text-ink-2">{a.excerpt}</p>
+    <p class="mt-2 text-xs text-muted">{a.publishedAt}</p>
+    <a class="btn btn-sm mt-3" href={`/blog/${a.slug}/`}>Read article</a>
+  </div>
+</article>

@@ -1,0 +1,38 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+export async function getStaticPaths() {
+  const entries = (await getCollection('help')).filter(e => !e.data.draft);
+  return entries.map(e => ({ params: { slug: e.data.slug }, props: { entry: e, entries } }));
+}
+const { entry, entries } = Astro.props;
+const g = entry.data;
+const { Content } = await render(entry);
+const others = entries.filter(e => e.data.slug !== g.slug);
+const jsonLd = { '@context': 'https://schema.org', '@type': 'WebPage', name: g.title,
+  description: g.metaDescription, dateModified: g.updatedAt };
+---
+<Base title={g.seoTitle} description={g.metaDescription} jsonLd={jsonLd}>
+  <article class="mx-auto max-w-3xl px-4 py-12">
+    <nav aria-label="Breadcrumb" class="text-sm text-muted">
+      <a href="/" class="hover:text-ink">Home</a> / <a href="/help/" class="hover:text-ink">Help</a> / {g.title}
+    </nav>
+    <h1 class="mt-3 text-3xl font-bold tracking-tight">{g.title}</h1>
+    <p class="mt-2 text-sm text-muted">Updated {g.updatedAt}</p>
+    <div class="prose-custom mt-6"><Content /></div>
+    <div class="card mt-12 flex flex-wrap items-center gap-4 p-6">
+      <div class="min-w-60 flex-1"><h2 class="text-lg font-bold">Try it in the app</h2>
+        <p class="mt-1 text-ink-2">Your library is private and stored in this browser.</p></div>
+      <a href="/app/" class="btn btn-primary">Open Prompt Saver</a>
+    </div>
+    <h2 class="mt-10 text-xl font-bold">More help guides</h2>
+    <ul class="mt-3 space-y-2">
+      {others.map(e => <li><a class="text-accent hover:underline" href={`/help/${e.data.slug}/`}>{e.data.title}</a></li>)}
+    </ul>
+  </article>
+  <style>
+    .prose-custom :global(h2) { font-size: 1.3rem; font-weight: 700; margin: 1.8rem 0 .5rem; }
+    .prose-custom :global(p) { margin: .7rem 0; line-height: 1.75; color: var(--ink-2); }
+    .prose-custom :global(code) { background: var(--surface-2); padding: .1rem .35rem; border-radius: .35rem; font-size: .9em; }
+  </style>
+</Base>

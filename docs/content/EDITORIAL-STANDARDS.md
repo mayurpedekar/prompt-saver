@@ -1,0 +1,2 @@
+# Editorial Standards
+Original, practical, honest content. Answer intent early; step-by-step instructions; labeled illustrative examples; limitations stated; no invented metrics, statistics, authors, credentials, testing claims or platform features. Verify platform behavior against official docs before publishing changes. Blog = educational/platform-independent; Help = product-specific instructions; primary keywords must not collide (test-enforced). Dates accurate; reading time derived from actual word count.

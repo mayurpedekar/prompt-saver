@@ -1,0 +1,41 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+const guides = (await getCollection('help')).filter(e => !e.data.draft).map(e => e.data);
+const jsonLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Prompt Saver Help Center' };
+---
+<Base title="Help Center — Prompt Saver" jsonLd={jsonLd}
+  description="Guides to getting started, keyboard shortcuts, variables, import/export, backup, local storage and offline mode.">
+  <section class="mx-auto max-w-6xl px-4 py-12">
+    <nav aria-label="Breadcrumb" class="text-sm text-muted"><a href="/" class="hover:text-ink">Home</a> / Help</nav>
+    <h1 class="mt-3 text-3xl font-bold tracking-tight">Help center</h1>
+    <p class="mt-3 max-w-3xl text-ink-2">Practical documentation for using Prompt Saver — from your first
+      prompt to backups, privacy and offline mode.</p>
+    <input id="help-search" type="search" placeholder="Search help…" aria-label="Search help" class="input mt-6 max-w-md" />
+    <div id="help-grid" class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {guides.map(g => (
+        <article class="card p-5" data-search={`${g.title} ${g.description}`.toLowerCase()}>
+          <h2 class="font-bold"><a class="hover:underline" href={`/help/${g.slug}/`}>{g.title}</a></h2>
+          <p class="mt-1 text-sm text-ink-2">{g.description}</p>
+          <a class="btn btn-sm mt-4" href={`/help/${g.slug}/`}>Read guide</a>
+        </article>))}
+    </div>
+    <p id="help-empty" class="card mt-4 hidden border-dashed p-8 text-center text-muted">No help guides match.</p>
+    <div class="card mt-12 flex flex-wrap items-center gap-4 p-6">
+      <div class="min-w-60 flex-1"><h2 class="text-xl font-bold">Ready to use it?</h2>
+        <p class="mt-1 text-ink-2">Open your private library — no account needed.</p></div>
+      <a href="/blog/" class="btn">Read the blog</a>
+      <a href="/app/" class="btn btn-primary">Open Prompt Saver</a>
+    </div>
+  </section>
+  <script>
+    const s = document.getElementById('help-search') as HTMLInputElement;
+    const cards = [...document.querySelectorAll<HTMLElement>('#help-grid [data-search]')];
+    s.addEventListener('input', () => {
+      const q = s.value.trim().toLowerCase(); let n = 0;
+      for (const c of cards) { const ok = !q || c.dataset.search!.includes(q);
+        c.classList.toggle('hidden', !ok); if (ok) n++; }
+      document.getElementById('help-empty')!.classList.toggle('hidden', n > 0);
+    });
+  </script>
+</Base>

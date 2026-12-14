@@ -17,4 +17,22 @@ const templates = defineCollection({
     featured: z.boolean(), draft: z.boolean(),
   }),
 });
-export const collections = { templates };
+const blog = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
+  schema: z.object({
+    title: z.string(), slug: z.string(), description: z.string(), excerpt: z.string(),
+    category: z.string(), tags: z.array(z.string()), primaryKeyword: z.string(),
+    secondaryKeywords: z.array(z.string()), seoTitle: z.string(), metaDescription: z.string(),
+    publishedAt: z.string(), updatedAt: z.string(), draft: z.boolean(), featured: z.boolean(),
+    relatedArticles: z.array(z.string()), relatedTemplates: z.array(z.string()),
+    relatedHelp: z.array(z.string()), references: z.array(z.string()),
+  }),
+});
+const help = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/help' }),
+  schema: z.object({
+    title: z.string(), slug: z.string(), description: z.string(), primaryKeyword: z.string(),
+    seoTitle: z.string(), metaDescription: z.string(), updatedAt: z.string(), draft: z.boolean(),
+  }),
+});
+export const collections = { templates, blog, help };

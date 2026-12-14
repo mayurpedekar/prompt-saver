@@ -1,0 +1,71 @@
+---
+import Base from '../../layouts/Base.astro';
+import ArticleCard from '../../components/blog/ArticleCard.astro';
+import TemplateCard from '../../components/templates/TemplateCard.astro';
+import { getCollection, render } from 'astro:content';
+export async function getStaticPaths() {
+  const entries = (await getCollection('blog')).filter(e => !e.data.draft);
+  return entries.map(e => ({ params: { slug: e.data.slug }, props: { entry: e, entries } }));
+}
+const { entry, entries } = Astro.props;
+const a = entry.data;
+const { Content, headings } = await render(entry);
+const minutes = Math.max(1, Math.round((entry.body ?? '').split(/\s+/).length / 200));
+const related = a.relatedArticles.map(s => entries.find(e => e.data.slug === s)).filter(Boolean);
+const templates = (await getCollection('templates')).map(e => e.data)
+  .filter(t => a.relatedTemplates.includes(t.id));
+const jsonLd = { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: a.title,
+  description: a.metaDescription, datePublished: a.publishedAt, dateModified: a.updatedAt,
+  author: { '@type': 'Organization', name: 'Prompt Saver' } };
+---
+<Base title={a.seoTitle} description={a.metaDescription} jsonLd={jsonLd}>
+  <article class="mx-auto max-w-3xl px-4 py-12">
+    <nav aria-label="Breadcrumb" class="text-sm text-muted">
+      <a href="/" class="hover:text-ink">Home</a> / <a href="/blog/" class="hover:text-ink">Blog</a> / {a.title}
+    </nav>
+    <p class="mt-4 text-xs font-semibold uppercase tracking-wide text-muted">{a.category}</p>
+    <h1 class="mt-1 text-3xl font-bold tracking-tight">{a.title}</h1>
+    <p class="mt-2 text-sm text-muted">Published {a.publishedAt} · Updated {a.updatedAt} · {minutes} min read · Prompt Saver editorial team</p>
+    {headings.length > 2 && (
+      <nav aria-label="Table of contents" class="card mt-6 p-4">
+        <p class="font-semibold">On this page</p>
+        <ul class="mt-2 space-y-1 text-sm">
+          {headings.filter(h => h.depth === 2).map(h =>
+            <li><a class="text-accent hover:underline" href={`#${h.slug}`}>{h.text}</a></li>)}
+        </ul>
+      </nav>)}
+    <div class="prose-custom mt-8">
+      <Content />
+    </div>
+    <div class="card mt-12 p-6">
+      <h2 class="text-xl font-bold">Save your best prompts in one place</h2>
+      <p class="mt-2 text-ink-2">Prompt Saver is a free, private, local-first prompt manager — no signup,
+        keyboard-first copying, and backups you control.</p>
+      <div class="mt-4 flex flex-wrap gap-2">
+        <a href="/app/" class="btn btn-primary">Open Prompt Saver</a>
+        <a href="/templates/" class="btn">Browse templates</a>
+      </div>
+    </div>
+    {templates.length > 0 && <>
+      <h2 class="mt-12 text-xl font-bold">Related templates</h2>
+      <div class="mt-4 grid gap-4 sm:grid-cols-2">{templates.map(t => <TemplateCard t={t} />)}</div>
+    </>}
+    {a.relatedHelp.length > 0 && <>
+      <h2 class="mt-10 text-xl font-bold">Related help</h2>
+      <ul class="mt-2 space-y-1">{a.relatedHelp.map(h =>
+        <li><a class="text-accent hover:underline" href={`/help/${h}/`}>Help: {h.replaceAll('-', ' ')}</a></li>)}</ul>
+    </>}
+    <h2 class="mt-12 text-xl font-bold">Keep reading</h2>
+    <div class="mt-4 grid gap-4 sm:grid-cols-2">
+      {related.map(e => <ArticleCard a={e.data} minutes={Math.max(1, Math.round((e.body ?? '').split(/\s+/).length / 200))} />)}
+    </div>
+  </article>
+  <style>
+    .prose-custom :global(h2) { font-size: 1.35rem; font-weight: 700; margin: 2rem 0 .6rem; letter-spacing: -0.01em; }
+    .prose-custom :global(p) { margin: .8rem 0; line-height: 1.75; color: var(--ink-2); }
+    .prose-custom :global(ol), .prose-custom :global(ul) { margin: .8rem 0; padding-left: 1.4rem; line-height: 1.7; color: var(--ink-2); }
+    .prose-custom :global(ol) { list-style: decimal; } .prose-custom :global(ul) { list-style: disc; }
+    .prose-custom :global(code) { background: var(--surface-2); padding: .1rem .35rem; border-radius: .35rem; font-size: .9em; }
+    .prose-custom :global(a) { color: var(--accent); text-decoration: underline; }
+  </style>
+</Base>

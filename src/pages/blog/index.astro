@@ -1,0 +1,61 @@
+---
+import Base from '../../layouts/Base.astro';
+import ArticleCard from '../../components/blog/ArticleCard.astro';
+import { getCollection } from 'astro:content';
+const entries = (await getCollection('blog')).filter(e => !e.data.draft)
+  .sort((a, b) => b.data.publishedAt.localeCompare(a.data.publishedAt));
+const minutes = (body = '') => Math.max(1, Math.round(body.split(/\s+/).length / 200));
+const cats = [...new Set(entries.map(e => e.data.category))];
+const featured = entries.find(e => e.data.featured) ?? entries[0];
+const jsonLd = { '@context': 'https://schema.org', '@type': 'Blog', name: 'Prompt Saver Blog',
+  description: 'Guides to saving, organizing and reusing AI prompts.' };
+---
+<Base title="Blog — AI Prompt Management Guides" jsonLd={jsonLd}
+  description="Practical guides to saving, organizing, backing up and reusing AI prompts across ChatGPT, Claude and Gemini.">
+  <section class="mx-auto max-w-6xl px-4 py-12">
+    <nav aria-label="Breadcrumb" class="text-sm text-muted"><a href="/" class="hover:text-ink">Home</a> / Blog</nav>
+    <h1 class="mt-3 text-3xl font-bold tracking-tight">Prompt management guides</h1>
+    <p class="mt-3 max-w-3xl text-ink-2">{entries.length} practical, original guides on saving, organizing,
+      securing and reusing AI prompts — written for people who use AI tools every day.</p>
+    <div class="mt-6 flex flex-wrap gap-2">
+      <input id="blog-search" type="search" placeholder="Search articles…" aria-label="Search articles" class="input min-w-56 flex-1" />
+      <select id="blog-cat" aria-label="Filter by topic" class="input w-auto">
+        <option value="">All topics</option>
+        {cats.map(c => <option value={c}>{c}</option>)}
+      </select>
+    </div>
+    <h2 class="mt-10 text-2xl font-bold tracking-tight">Featured</h2>
+    <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <ArticleCard a={featured.data} minutes={minutes(featured.body)} />
+    </div>
+    <h2 class="mt-12 text-2xl font-bold tracking-tight">All articles</h2>
+    <p id="blog-count" class="mt-1 text-sm text-muted" aria-live="polite"></p>
+    <div id="blog-grid" class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {entries.map(e => <ArticleCard a={e.data} minutes={minutes(e.body)} />)}
+    </div>
+    <p id="blog-empty" class="card mt-4 hidden border-dashed p-8 text-center text-muted">No articles match your search.</p>
+    <div class="card mt-12 flex flex-wrap items-center gap-4 p-6">
+      <div class="min-w-60 flex-1">
+        <h2 class="text-xl font-bold">Put the guides into practice</h2>
+        <p class="mt-1 text-ink-2">Browse 40 free prompt templates, then save your favorites to a private library.</p>
+      </div>
+      <a href="/templates/" class="btn">Template library</a>
+      <a href="/app/" class="btn btn-primary">Open Prompt Saver</a>
+    </div>
+  </section>
+  <script>
+    const s = document.getElementById('blog-search') as HTMLInputElement;
+    const c = document.getElementById('blog-cat') as HTMLSelectElement;
+    const cards = [...document.querySelectorAll<HTMLElement>('#blog-grid [data-search]')];
+    function filter() {
+      const q = s.value.trim().toLowerCase(); let n = 0;
+      for (const card of cards) {
+        const ok = (!q || card.dataset.search!.includes(q)) && (!c.value || card.dataset.category === c.value);
+        card.classList.toggle('hidden', !ok); if (ok) n++;
+      }
+      document.getElementById('blog-count')!.textContent = `${n} of ${cards.length} articles`;
+      document.getElementById('blog-empty')!.classList.toggle('hidden', n > 0);
+    }
+    s.addEventListener('input', filter); c.addEventListener('change', filter); filter();
+  </script>
+</Base>
